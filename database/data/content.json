@@ -1,0 +1,1255 @@
+{
+ "members": [
+  {
+   "name": {
+    "ar": "د. طارق جابر",
+    "en": "Dr. Tariq Jaber"
+   },
+   "role": {
+    "ar": "رئيس نادي جدة لجراحة الفتق",
+    "en": "President of Jeddah Hernia Club"
+   },
+   "slug": null,
+   "photo": "assets/media/2022/08/image.png",
+   "bio": {
+    "ar": "<p>رئيس اقسام الجراحة بمستشفى الملك خالد للحرس الوطني بجدة<br/>استشاري الجراحة العامة جراحات السمنة و المناظير<br/>رئيس قسم جراحات الجهاز الهضمي العلوي و جراحات السمنة و المناظير في مستشفى الملك خالد للحرس الوطني بجدة<br/>عضو هيئة التدريس بجامعة الملك سعود للعلوم الصحية<br/>رئيس قسم جراحات الفتق في الجمعية السعودية للجراحة<br/>رئيس نادي جدة لجراحة الفتق<br/>خبير جراحات الفتق و ترميم البطن</p>"
+   },
+   "website": "https://drtjteam.com/",
+   "socials": [
+    {
+     "icon": "facebook",
+     "url": "https://www.facebook.com/Drtjteam/"
+    },
+    {
+     "icon": "twitter",
+     "url": "https://twitter.com/drtjteam"
+    },
+    {
+     "icon": "instagram",
+     "url": "https://www.instagram.com/drtjteam/?hl=en"
+    },
+    {
+     "icon": "snapchat",
+     "url": "https://t.snapchat.com/cKKo1e6s"
+    },
+    {
+     "icon": "envelope",
+     "url": "mailto:doctor-tj@hotmail.com"
+    }
+   ],
+   "is_president": true,
+   "has_page": false,
+   "sort": 0
+  },
+  {
+   "wp_id": 475,
+   "name": {
+    "ar": "د.عويض محمد المالكي",
+    "en": "Dr. Owaid Mohammed Al-Malki"
+   },
+   "slug": "owed-mohamed",
+   "photo": "assets/media/2023/04/WhatsApp-Image-2023-04-05-at-20.29.28.jpeg",
+   "bio": {
+    "ar": "<p>استشاري الجراحة العامة، جراحة المناظير المتقدمة والسمنة.<br/>كلية الطب، جامعة الطائف.</p>"
+   },
+   "website": null,
+   "socials": [
+    {
+     "icon": "twitter",
+     "url": "https://twitter.com/owaidalmalkimd?lang=en"
+    },
+    {
+     "icon": "envelope",
+     "url": "mailto:oalmalki@tu.edu.sa"
+    },
+    {
+     "icon": "whatsapp",
+     "url": "https://t.co/CmHwJ43Rjo"
+    }
+   ],
+   "is_president": false,
+   "has_page": true,
+   "sort": 1
+  },
+  {
+   "wp_id": 481,
+   "name": {
+    "ar": "د هشام هارون",
+    "en": "Dr. Hesham Haroun"
+   },
+   "slug": "hesham",
+   "photo": "assets/media/2023/04/WhatsApp-Image-2023-04-06-at-01.37.17.jpeg",
+   "bio": {
+    "ar": "<p>استشاري جراحة المناظير والسمنة<br/>المستشفي العسكري خميس مشيط<br/>MD FRCS FACS</p>"
+   },
+   "website": null,
+   "socials": [
+    {
+     "icon": "envelope",
+     "url": "mailto:heshamabdelsalam2019@gmail.com"
+    },
+    {
+     "icon": "whatsapp",
+     "url": "https://wa.link/wb75dl"
+    }
+   ],
+   "is_president": false,
+   "has_page": true,
+   "sort": 2
+  },
+  {
+   "wp_id": 488,
+   "name": {
+    "ar": "دكتور عادل الجوهري",
+    "en": "Dr. Adel Al-Johari"
+   },
+   "slug": "adel",
+   "photo": "assets/media/2023/04/WhatsApp-Image-2023-04-06-at-19.32.07-1.jpeg",
+   "bio": {
+    "ar": "<p>ستاذ مشارك واستشاري <br/>جراحة عامة وجراحة مناظير متقدمة وجراحة الغدد<br/>مستشفى جامعة الملك عبدالعزيز بجدة</p>"
+   },
+   "website": null,
+   "socials": [
+    {
+     "icon": "envelope",
+     "url": "mailto:Adeljohari@yahoo.com"
+    },
+    {
+     "icon": "whatsapp",
+     "url": "https://wa.link/wst0sn"
+    }
+   ],
+   "is_president": false,
+   "has_page": true,
+   "sort": 3
+  },
+  {
+   "wp_id": 498,
+   "name": {
+    "ar": "د. زيد عمر مليباري",
+    "en": "Dr. Zaid Omar Malaibari"
+   },
+   "slug": "zid-omar",
+   "photo": "assets/media/2023/04/WhatsApp-Image-2023-04-07-at-02.11.23.jpeg",
+   "bio": {
+    "ar": "<p>البورد الأوروبي في جراحة الفتوق وجدار البطن، زمالة مركز هامبورغ للفتق، البورد الألماني في الجراحة العامة والأحشاء، أستاذ الجراحة المساعد بكلية الطب، جامعة تبوك</p>"
+   },
+   "website": null,
+   "socials": [
+    {
+     "icon": "whatsapp",
+     "url": "https://wa.link/4rbdmf"
+    },
+    {
+     "icon": "linkedin",
+     "url": "https://www.linkedin.com/in/zaidmalaibari/"
+    }
+   ],
+   "is_president": false,
+   "has_page": true,
+   "sort": 4
+  },
+  {
+   "wp_id": 507,
+   "name": {
+    "ar": "د.اسحاق محمد مضوي",
+    "en": "Dr. Ishaq Mohammed Madawi"
+   },
+   "slug": "eshak-mohamed",
+   "photo": "assets/media/2023/04/WhatsApp-Image-2023-04-07-at-10.07.31.jpeg",
+   "bio": {
+    "ar": "<p>استشاري الجراحة العامة . زمالة الكلية الملكية للجراحين بايرلندا<br/>زمالة جراحة المناظير سنغافورة<br/>مستشفي الملك فهد للقوات المسلحة، جدة</p>"
+   },
+   "website": null,
+   "socials": [],
+   "is_president": false,
+   "has_page": true,
+   "sort": 5
+  },
+  {
+   "wp_id": 519,
+   "name": {
+    "ar": "د.عمرو سليمان جستنيه",
+    "en": "Dr. Amr Suliman Jastaniah"
+   },
+   "slug": "amro-suliman",
+   "photo": "assets/media/2023/04/WhatsApp-Image-2023-04-07-at-19.57.54.jpeg",
+   "bio": {
+    "ar": "<p>إستشاري جراحة عامة ، مدير برنامج تدريب الجراحة العامة ورئيس قسم العمليات <br/>مدينة الملك فيصل الطبية - أبها، عسير</p>"
+   },
+   "website": null,
+   "socials": [
+    {
+     "icon": "twitter",
+     "url": "https://twitter.com/amro_jastaniah?lang=en"
+    },
+    {
+     "icon": "instagram",
+     "url": "https://www.instagram.com/dr.amro_jastaniah/"
+    },
+    {
+     "icon": "linkedin",
+     "url": "https://www.linkedin.com/in/amro-jastaniah-004aa779/?originalSubdomain=sa"
+    }
+   ],
+   "is_president": false,
+   "has_page": true,
+   "sort": 6
+  },
+  {
+   "wp_id": 520,
+   "name": {
+    "ar": "د. باتريك جرجي",
+    "en": "Dr. Patrick Gergi"
+   },
+   "slug": "patrik",
+   "photo": "assets/media/2023/04/WhatsApp-Image-2023-04-08-at-12.43.53-1.jpeg",
+   "bio": {
+    "ar": "<p>البورد اللبناني في الجراحة العامة عام 2012 تلاه دبلوم في جراحة الجهاز الهضمي وجراحة المناظير المتقدمة من جامعة باريس ، فرنسا.</p><p>استشاري الجراحة العامة وجراحة المناظير بمستشفى الدكتور سليمان فقيه بجدة مع اهتمام خاص بجراحة جدار البطن والفتق وجراحات الفتق التنظيرية المتقدمة.</p><p>عضو في جمعية الفتق الأوروبية.</p><p>Lebanese board in General Surgery in 2012 followed by a Diploma in digestive and advanced laparoscopic surgery from Paris University, France.</p><p>General and Laparoscopic surgery consultant in Doctor Soliman Fakeeh Hospital in Jeddah with special interest in abdominal wall and hernia surgery and advanced laparoscopic hernia surgeries.</p><p>Member of the European hernia Society.</p>"
+   },
+   "website": null,
+   "socials": [],
+   "is_president": false,
+   "has_page": true,
+   "sort": 7
+  },
+  {
+   "wp_id": 521,
+   "name": {
+    "ar": "د. أحمد البريكان",
+    "en": "Dr. Ahmed Al-Burakan"
+   },
+   "slug": "ahmed",
+   "photo": "assets/media/2023/04/WhatsApp-Image-2023-04-09-at-22.40.50.jpeg",
+   "bio": {
+    "ar": "<p>أستاذ مساعد واستشاري جراحة الإصابات والحالات الحرجة والعناية المركّزة<br/>.نائب رئيس قسم الجراحة للشؤون الإكلينيكية<br/>.قسم الجراحة، كليّة الطب<br/>.جامعة الملك سعود</p>"
+   },
+   "website": null,
+   "socials": [
+    {
+     "icon": "envelope",
+     "url": "mailto:aalburakan@ksu.edu.sa"
+    },
+    {
+     "icon": "whatsapp",
+     "url": "https://wa.link/eutfoc"
+    }
+   ],
+   "is_president": false,
+   "has_page": true,
+   "sort": 8
+  },
+  {
+   "wp_id": 709,
+   "name": {
+    "ar": "دكتور سمير عبدالله صفته",
+    "en": "Dr. Sameer Abdullah Softa"
+   },
+   "slug": "dr-sameer-softa",
+   "photo": "assets/media/2023/05/WhatsApp-Image-2023-05-15-at-18.42.23.jpeg",
+   "bio": {
+    "ar": "<p>عضو هيئة التدريس بكلية الطب جامعة ام القرى <br/>الزمالة الكندية في الجراحة العامة FRCSC</p>"
+   },
+   "website": null,
+   "socials": [
+    {
+     "icon": "facebook",
+     "url": "https://www.facebook.com/sameer.softa.3/"
+    },
+    {
+     "icon": "twitter",
+     "url": "https://twitter.com/DrSofta"
+    }
+   ],
+   "is_president": false,
+   "has_page": true,
+   "sort": 9
+  },
+  {
+   "wp_id": 691,
+   "name": {
+    "ar": "د. أشرف عبدالرحمن مغربي",
+    "en": "Dr. Ashraf Abdulrahman Maghrabi"
+   },
+   "slug": "dr-ashraf-maghrby",
+   "photo": "assets/media/2023/05/WhatsApp-Image-2023-05-15-at-06.14.57.jpeg",
+   "bio": {
+    "ar": "<p>رئيس مجلس إدارة الجمعية السعودية للجراحة العامة <br/>. رئيس المجموعة السعودية لجراحة الصدر <br/>. رئيس وحدة جراحات الصدر <br/>. أستاذ الجراحة مشارك <br/>. استشاري جراحات الصدر ومناظير الجهاز الهضمي العلوي والسمنة <br/>. قسم الجراحة، كلية الطب، جامعة الملك عبدالعزيز بجدة</p>"
+   },
+   "website": null,
+   "socials": [
+    {
+     "icon": "envelope",
+     "url": "mailto:AshrafMaghrabi@hotmail.com"
+    },
+    {
+     "icon": "whatsapp",
+     "url": "https://wa.link/h5u78b"
+    },
+    {
+     "icon": "auxicon-ios-telephone",
+     "url": "tel:+966543628629"
+    },
+    {
+     "icon": "twitter",
+     "url": "https://twitter.com/AshrafMaghrabi"
+    },
+    {
+     "icon": "snapchat",
+     "url": "https://www.snapchat.com/add/ashrafmaghrabiue"
+    }
+   ],
+   "is_president": false,
+   "has_page": true,
+   "sort": 10
+  },
+  {
+   "wp_id": 664,
+   "name": {
+    "ar": "د.وليد عبدالرحمن الجهني",
+    "en": "Dr. Waleed Abdulrahman Al-Juhani"
+   },
+   "slug": "dr-waled-abdulrahman",
+   "photo": "assets/media/2023/05/WhatsApp-Image-2023-05-14-at-12.50.03.jpeg",
+   "bio": {
+    "ar": "<p>استشاري جراحة عامة وجراحة مناظير الجهاز الهضمي <br/>استاذ مساعد في جامعة الملك سعود للعلوم الصحية <br/>زمالة جراحة مناظير الجهاز الهضمي نابولي، ايطاليا </p>"
+   },
+   "website": null,
+   "socials": [
+    {
+     "icon": "whatsapp",
+     "url": "https://wa.link/fd71ss"
+    },
+    {
+     "icon": "phone",
+     "url": "tel:0504608502"
+    },
+    {
+     "icon": "twitter",
+     "url": "https://twitter.com/dr_aljehani?lang=en"
+    }
+   ],
+   "is_president": false,
+   "has_page": true,
+   "sort": 11
+  },
+  {
+   "wp_id": 641,
+   "name": {
+    "ar": "د حسام زهير عدي",
+    "en": "Dr. Hussam Zuhair Adi"
+   },
+   "slug": "dr-hussam-adi",
+   "photo": "assets/media/2023/05/WhatsApp-Image-2023-05-03-at-17.00.54.jpeg",
+   "bio": {
+    "ar": "<p>استشاري جراحة المناظير <br/>رئيس مركز جراحة السمنة و المناظير المتقدمة <br/>مدير برنامج تدريب الجراحة العامة <br/>مشفى الملك سلمان للقوات المسلحة - تبوك</p>\n<p>Dr Hussam Adi, MD, MSc, MMAS, FACS, FASMBS</p>\n<p>-Consultant Laparoscopic Surgeon <br/>- Head of Advanced laparoscopic and Bariatric surgery center<br/>- Director of general surgery training program</p>"
+   },
+   "website": null,
+   "socials": [
+    {
+     "icon": "facebook",
+     "url": "https://www.facebook.com/hussam.adi.1"
+    },
+    {
+     "icon": "envelope",
+     "url": "mailto:hussamadi73@hotmail.com"
+    },
+    {
+     "icon": "whatsapp",
+     "url": "https://wa.link/etdddi"
+    },
+    {
+     "icon": "phone",
+     "url": "tel:0502075839"
+    }
+   ],
+   "is_president": false,
+   "has_page": true,
+   "sort": 12
+  },
+  {
+   "wp_id": 880,
+   "name": {
+    "ar": "د طلال الخويطر",
+    "en": "Dr. Talal Al-Khowaiter"
+   },
+   "slug": "د-طلال-الخويطر",
+   "photo": "assets/media/2023/06/WhatsApp-Image-2023-06-12-at-15.07.16.jpeg",
+   "bio": {
+    "ar": "<p>بكالوريوس من جامعة الطائف ، حاصل على البورد السعودي في الجراحة العامة .. تخصص دقيق لمدة عامين من جامعة غنت - مستشفى بروج في بلجيكا في جراحة السمنة والمناظير الجراحية المتقدمة<br/>عضو عامل في الجمعية الأمريكية للجراحين <br/>عضو في الجمعية العالمية لجراحة السمنة <br/>عضو عامل في الجمعية السعودية لجراحة السمنة</p>"
+   },
+   "website": null,
+   "socials": [
+    {
+     "icon": "envelope",
+     "url": "mailto:dr_tka@hotmail.com"
+    },
+    {
+     "icon": "whatsapp",
+     "url": "https://wa.link/xyttpl"
+    },
+    {
+     "icon": "phone",
+     "url": "tel:0505611698"
+    }
+   ],
+   "is_president": false,
+   "has_page": true,
+   "sort": 13
+  },
+  {
+   "wp_id": 816,
+   "name": {
+    "ar": "د/ هيثم الزامل",
+    "en": "Dr. Haitham Al-Zamel"
+   },
+   "slug": "dr-haitham-zamel",
+   "photo": "assets/media/2023/06/WhatsApp-Image-2023-06-05-at-12.17.02.jpeg",
+   "bio": {
+    "ar": "<p>استاذ مشارك</p><p>إستشاري جراحة مناظير/ جراحة إصابات و الجراحات الإسعافيه المستعجلة <br/>نائب رئيس أقسام الجراحه في مستشفى الحرس الوطني (مدينة الملك عبدالعزيز الطبية) بالرياض <br/>حاصل على الزماله الامريكيه في الجراحه<br/>و الزماله الفرنسيه في جراحة المناظير</p>"
+   },
+   "website": null,
+   "socials": [
+    {
+     "icon": "envelope",
+     "url": "mailto:dralzamel@gmail.com"
+    },
+    {
+     "icon": "twitter",
+     "url": "https://twitter.com/alheythem?lang=en"
+    }
+   ],
+   "is_president": false,
+   "has_page": true,
+   "sort": 14
+  },
+  {
+   "wp_id": 817,
+   "name": {
+    "ar": "د. فراس محمد الصناع",
+    "en": "Dr. Feras Mohammed Al-Sanaa"
+   },
+   "slug": "dr-feras-mohammed",
+   "photo": "assets/media/2023/06/WhatsApp-Image-2023-06-05-at-12.33.27.jpeg",
+   "bio": {
+    "ar": "<p>استشاري الجراحة العامة وجراحة الاصابات والحالات الحرجة</p><p>مهتم بعمليات اصلاح الفتق البطني المعقد وترميم عضلات البطن</p>"
+   },
+   "website": null,
+   "socials": [
+    {
+     "icon": "envelope",
+     "url": "mailto:feras.alsannaa@hotmail.com"
+    }
+   ],
+   "is_president": false,
+   "has_page": true,
+   "sort": 15
+  },
+  {
+   "wp_id": 740,
+   "name": {
+    "ar": "د.رامز احمد عايش",
+    "en": "Dr. Ramez Ahmed Ayesh"
+   },
+   "slug": "dr-ramez-ahmed",
+   "photo": "assets/media/2023/05/WhatsApp-Image-2023-05-16-at-16.36.18.jpeg",
+   "bio": {
+    "ar": "<p>استشاري جراحه عامه وجراحه المناظير المتقدمه في مدينه الملك عبد العزيز الطبيه بجده<br/>زميل الكليه الملكيه البريطانيه للجراحه لندن<br/>الزماله السعوديه للجراحه<br/>خبره في جراحات الفتق المعقده بالمنظار واعاده ترميم واصلاح جدار البطن</p>"
+   },
+   "website": null,
+   "socials": [
+    {
+     "icon": "facebook",
+     "url": "https://www.facebook.com/hussam.adi.1"
+    },
+    {
+     "icon": "envelope",
+     "url": "mailto:hussamadi73@hotmail.com"
+    },
+    {
+     "icon": "whatsapp",
+     "url": "https://wa.link/etdddi"
+    },
+    {
+     "icon": "phone",
+     "url": "tel:0502075839"
+    }
+   ],
+   "is_president": false,
+   "has_page": true,
+   "sort": 16
+  },
+  {
+   "wp_id": 992,
+   "name": {
+    "ar": "د.ريفان اليامي",
+    "en": "Dr. Rifan Al-Yami"
+   },
+   "slug": "dr-rifan",
+   "photo": "assets/media/2023/09/WhatsApp-Image-2023-09-22-at-11.55.28.jpg",
+   "bio": {
+    "ar": "<p>استشاري جراحة عامة و جراحة الاصابات والحالات الحرجة<br/>مدير خدمات غرف العمليات الجراحية وعمليات اليوم الواحد<br/>استاذ مساعد في الجراحة ، جامعة الملك سعود بن عبدالعزيز للعلوم الصحية <br/>الحرس الوطني، الرياض</p>"
+   },
+   "website": null,
+   "socials": [
+    {
+     "icon": "envelope",
+     "url": "mailto:Dr.Rifan@gmail.com"
+    },
+    {
+     "icon": "whatsapp",
+     "url": "https://wa.link/ucg6k0"
+    }
+   ],
+   "is_president": false,
+   "has_page": true,
+   "sort": 17
+  },
+  {
+   "wp_id": 1041,
+   "name": {
+    "ar": "د / عادل علي المالكي",
+    "en": "Dr. Adel Ali Al-Malki"
+   },
+   "slug": "adel-ali-malki",
+   "photo": "assets/media/2024/03/WhatsApp-Image-2024-03-28-at-01.44.00_7e2d586e.jpg",
+   "bio": {
+    "ar": "<p>استشاري جراحه عامه ومناظير<br/>مجمع الملك فيصل الطبي في الطايف</p>"
+   },
+   "website": null,
+   "socials": [
+    {
+     "icon": "envelope",
+     "url": "mailto:dradilabolian@yahoo.com"
+    },
+    {
+     "icon": "phone",
+     "url": "tel:0543864373"
+    },
+    {
+     "icon": "twitter",
+     "url": "https://x.com/abofrasabofras?t=uhq0hWdpn3aPtTeELAOLcA&s=08"
+    },
+    {
+     "icon": "facebook",
+     "url": "https://www.facebook.com/abofrasa?mibextid=ZbWKwL"
+    },
+    {
+     "icon": "snapchat",
+     "url": "https://www.snapchat.com/add/abofraas?share_id=QNebNmyAT34&locale=en-GB"
+    }
+   ],
+   "is_president": false,
+   "has_page": true,
+   "sort": 18
+  },
+  {
+   "wp_id": null,
+   "name": {
+    "ar": "تحت التحديث",
+    "en": "Coming soon"
+   },
+   "slug": null,
+   "photo": null,
+   "bio": null,
+   "website": null,
+   "socials": [],
+   "is_president": false,
+   "has_page": false,
+   "sort": 19
+  },
+  {
+   "wp_id": null,
+   "name": {
+    "ar": "تحت التحديث",
+    "en": "Coming soon"
+   },
+   "slug": null,
+   "photo": null,
+   "bio": null,
+   "website": null,
+   "socials": [],
+   "is_president": false,
+   "has_page": false,
+   "sort": 20
+  },
+  {
+   "wp_id": null,
+   "name": {
+    "ar": "تحت التحديث",
+    "en": "Coming soon"
+   },
+   "slug": null,
+   "photo": null,
+   "bio": null,
+   "website": null,
+   "socials": [],
+   "is_president": false,
+   "has_page": false,
+   "sort": 21
+  },
+  {
+   "wp_id": null,
+   "name": {
+    "ar": "تحت التحديث",
+    "en": "Coming soon"
+   },
+   "slug": null,
+   "photo": null,
+   "bio": null,
+   "website": null,
+   "socials": [],
+   "is_president": false,
+   "has_page": false,
+   "sort": 22
+  },
+  {
+   "wp_id": null,
+   "name": {
+    "ar": "تحت التحديث",
+    "en": "Coming soon"
+   },
+   "slug": null,
+   "photo": null,
+   "bio": null,
+   "website": null,
+   "socials": [],
+   "is_president": false,
+   "has_page": false,
+   "sort": 23
+  },
+  {
+   "wp_id": null,
+   "name": {
+    "ar": "تحت التحديث",
+    "en": "Coming soon"
+   },
+   "slug": null,
+   "photo": null,
+   "bio": null,
+   "website": null,
+   "socials": [],
+   "is_president": false,
+   "has_page": false,
+   "sort": 24
+  }
+ ],
+ "posts": [
+  {
+   "wp_id": 25,
+   "wp_author": 2,
+   "slug": "ahmed-burakan",
+   "title": {
+    "ar": "لماذا تفشل عمليات الفتق احياناً ؟",
+    "en": "Why Do Hernia Repairs Sometimes Fail?"
+   },
+   "author_name": {
+    "ar": "د. أحمد البريكان",
+    "en": "Dr. Ahmed Al-Burakan"
+   },
+   "member": "ahmed",
+   "content": {
+    "ar": "<p>فشل عمليات الفتق ورجوعه من الأمور اللتي يخشى المرضى حدوثها عند إجراء عمليات الفتق. فلماذا “تفشل” بعض عمليات الفتق؟ وماهي أسباب رجوعه؟</p>\n<p>بداية، الفتق عبارة عن ثقب في جدار البطن تخرج من خلاله الأنسجة أو الأعضاء من تجويف البطن. ويتم علاج الفتق عادة بواسطة عملية جراحية، حيث يتم إعادة محتويات الفتق إلى مكانها الطبيعي واصلاح الفتق بربط العضلات والأنسجة بالخياطة وتدعيم جدار البطن باستخدام شبكة في حال عدم وجود مايمنع ذلك. وبشكل عام، يعتبر العلاج الجراحي للفتق آمنًا وفعالًا. بل واصبح من الممكن عمل انواع خاصة من الفتوق غير المعقّدة باستخدام المنظار الجراحي دون الحاجة لفتح البطن.</p>\n<p>الجدير بالذكر، ان عمليات الفتق على اختلافها قد تكون ناجحة في بادئ الأمر، ولكن قد يعاود الفتق الظهور بأعراض مشابهة أو مختلفة عن الفتق السابق، مسبّباً الأذى والحرج للمريض.</p>\n<p>في الواقع، هناك عدّة أسباب لعودة الفتق بعد العمليّة. لفهم هذه الأسباب علينا أن نعي أن عمليات الفتق ماهي الا اصلاح وترميم لجدار البطن وتدعيم له. وعلى هذا يتطلّب نجاحها أن يكون لدى الجسم القدرة على التشافي وبناء الأنسجة السّليمة لتعويض الضعف الموجود بسبب الفتق. وعلى هذا، فمن أهمّ العوامل التي يمكن أن تزيد من احتمالية رجوع الفتق بعد العملية الجراحية هي العمر المتقدم، حيث أن تقدّم العمر يؤدّي إلى ضعف الأنسجة والعضلات وزيادة احتمالية تمزقها مرة أخرى. ومن العوامل الأخرى كذلك الإصابة بالسمنة حيث تشكّل السمنة ثقلاً على جدار البطن قد يمنعه من التعافي بالشكل المطلوب. كما يعتبر التدخين من مسبّبات فشل أي عمليّة حيث أنه يؤدّي إلى قلّة وصول الاوكسجين الى مكان اصلاح الفتق والجرح وبالتالي يضعف من قدرته على الالتئام والتعافي.</p>\n<p>وكما هو معروف عن الفتوق أنها تتشكّل في أماكن مختلفة وبعدّة أحجام وقد يصنّف بعضها على أنّها فتوق معقّدة، وعلى ذلك فمن الضروري أن يتم إصلاح الفتق بما يتناسب مع حجمه وتعقيده. وللأسف قد يكون من أسباب عودة الفتق استخدام تقنية جراحية غير فعالة، أو عدم إجراء العملية على الشكل المطلوب، أو عدم استخدام شبكة للفتق اللذي يستدعي ذلك عند إصلاحه. وقد تؤدي العمليّة كونها تدخل جراحي على جدار البطن إلى تشكل منطقة ضعف جديدة في العضلات أو الأنسجة اللينة التي تحيط بالمنطقة المصابة، مما يؤدي إلى نشوء فتق مشابه للفتق السابق في منطقة العمليّة. وعلى ذلك فاختيار الجرّاح المتخصّص في المستشفى المناسب مهمّ لضمان عمل العمليّة الأنسب لمريض الفتق.</p>\n<p>ومن أجل تجنب فشل العملية الجراحية وعودة الفتق، ينصح باتباع تعليمات الرعاية اللازمة بعد العملية، مثل تجنب الأنشطة الرياضية الشاقة والراحة الكافية. كما ينبغي على المريض تجنب الإجهاد الزائد والعمل الشاق بعد العملية. أدام الله علينا وعليكم الصحّة والعافية.</p>\n<p>د. أحمد البريكان</p>",
+    "en": "<p>A failed hernia repair and the return of the hernia are among the things patients fear most when they undergo hernia surgery. So why do some hernia operations “fail”? And what causes a hernia to come back?</p>\n<p>To begin with, a hernia is an opening in the abdominal wall through which tissue or organs push out of the abdominal cavity. A hernia is usually treated with surgery: the contents of the hernia are returned to their normal place, and the hernia is repaired by bringing the muscles and tissues together with sutures and reinforcing the abdominal wall with a mesh, unless there is a reason not to use one. In general, surgical treatment of a hernia is considered safe and effective. Certain types of uncomplicated hernias can now even be repaired laparoscopically, without the need to open the abdomen.</p>\n<p>It is worth noting that hernia operations of all kinds may succeed at first, yet the hernia may reappear with symptoms that are similar to, or different from, the original hernia, causing the patient harm and embarrassment.</p>\n<p>In fact, there are several reasons why a hernia may return after surgery. To understand them, we must realise that hernia surgery is simply a repair, reconstruction and reinforcement of the abdominal wall. Its success therefore depends on the body’s ability to heal and build healthy tissue that makes up for the weakness caused by the hernia. Accordingly, one of the most important factors that can increase the chance of a hernia returning after surgery is advanced age, since ageing weakens tissues and muscles and makes them more likely to tear again. Another factor is obesity, as excess weight places a load on the abdominal wall that may prevent it from healing properly. Smoking is also a cause of failure in any operation, because it reduces the oxygen reaching the repair site and the wound, which weakens their ability to heal and recover.</p>\n<p>As is well known, hernias form in different places and come in various sizes, and some of them are classified as complex hernias. It is therefore essential that each hernia is repaired in a way that suits its size and complexity. Unfortunately, a hernia may return because an ineffective surgical technique was used, because the operation was not performed as it should have been, or because no mesh was used for a hernia that required one. And since the operation is itself a surgical intervention on the abdominal wall, it may create a new area of weakness in the muscles or soft tissues surrounding the affected area, leading to a hernia similar to the previous one at the site of the operation. For this reason, choosing a specialised surgeon in the right hospital is important to make sure the hernia patient receives the most suitable operation.</p>\n<p>To avoid a failed operation and the return of the hernia, patients are advised to follow the necessary post-operative care instructions, such as avoiding strenuous sports and getting enough rest. Patients should also avoid excessive strain and heavy work after the operation. We wish you all lasting health and wellbeing.</p>\n<p>Dr. Ahmed Al-Burakan</p>"
+   },
+   "featured_image": null,
+   "published_at": "2022-08-21 17:36:52",
+   "show_in_topics": true,
+   "show_on_home": true,
+   "home_sort": 1
+  },
+  {
+   "wp_id": 702,
+   "wp_author": 6,
+   "slug": "hernia-and-pregnancy",
+   "title": {
+    "ar": "الفتق والحمل",
+    "en": "Hernia and Pregnancy"
+   },
+   "author_name": {
+    "ar": "د. زيد عمر مليباري",
+    "en": "Dr. Zaid Omar Malaibari"
+   },
+   "member": "zid-omar",
+   "content": {
+    "ar": "<p>ما هو الفتق؟<br/>الفتق هو حالة طبية شائعة تنطوي على بروز عضو أو نسيج من خالل منطقة ضعيفة أو تالفة في جدار البطن. هذا<br/>الجدار يتكون من عدة طبقات تبدأ من الجلد خارجيا وتنتهي بالغشاء البريتوني المحيط بتجويف الجسم الداخلي والذي<br/>يغلف معظم األعضاء الداخلية للجسم مثل الكبد واألمعاء.<br/>هناك أنواع مختلفة للفتوق، تقسم بشكل عام حسب موقع الفتق في الجسم. فهناك الفتق السري )منطقة السرة( والفتق الفوق<br/>معوي )المنطقة الممتدة بين الطرف السفلي لعظمة القص والسرة( والفتق اإلربي )منطقة اتصال الفخذ بالجذع( وغيرها.<br/>أكثر األنواع شيوعا لدى النساء الحوامل هو الفتق السري والفوق معوي، وذلك ألن المنطقة المحيطة بالسرة هي نقطة<br/>ضعف طبيعية في جدار البطن لدى كل شخص، وإذا لم يتمكن جدار البطن من تحمل الضغط داخل البطن في حالة الحمل<br/>فسيحدث الفتق.<br/>وأما الفتق األربي فقد كان يعتقد في السابق أنه شائع لدى النساء الحوامل، ولكن الدراسات الجديدة أوضحت أن معظم<br/>األعراض المشابهة ألعراض الفتق اإلربي عند الحوامل ليست بسبب الفتق وإنما بسبب ما يسمى دوالي أربطة الرحم<br/>المرتبطة بالحمل، وهي حالة تنتهي ذاتيا في العادة بعد الوالدة، ونادرا ما تحتاج إلى عالج أو تدخل جراحي.<br/>األعراض:<br/>يمكن أن تختلف أعراض الفتق أثناء الحمل تبعًا لمكان وشدة الفتق. في أغلب الحاالت ال يسبب الفتق أي أعراض على<br/>اإلطالق، ولكن بعض األعراض الشائعة للفتق تشمل األلم أو االنزعاج في المنطقة المصابة، وانتفاخ أو كتلة مرئية أو<br/>محسوسة، والشعور بالضغط أو الثقل في البطن. في بعض الحاالت، يمكن أن يسبب الفتق مضاعفات مثل انسداد األمعاء<br/>و انخناقها او انحباس األنسجة الدهنية، والتي تتطلب عناية طبية عاجلة، ولكنها نادرة الحدوث.<br/>العالج:<br/>أعراض الفتق ممكناً تعتمد خيارات عالج الفتق أثناء الحمل على شدة الحالة. في أغلب الحاالت ، يكون التحكم في<br/>باستخدام بعض اإلجراءات التحفظية مثل ارتداء المالبس أو األحزمة الداعمة للمساعدة في تخفيف الضغط على المنطقة<br/>المصابة. بعد انتهاء فترة الحمل والوالدة، يتم تقييم الحالة مرة أخرى وتحديد العالج المناسب. قد تكون الجراحة مطلوبة<br/>في الحاالت األكثر شدة، ولكن عادةً ما تكون الجراحة أثناء الحمل مخصصة للحاالت الطارئة فقط، ألنها قد تشكل بعض<br/>المخاطر على كل من األم والجنين.<br/>ختاما:<br/>يعتبر الفتق حالة طبية شائعة يمكن أن تعاني منها العديد من النساء الحوامل. في حين أن الفتق يمكن أن يكون مزعجا<br/>وحتى مؤلما, يمكن إدارة معظم الحالات بإجراءات تحفظية والا تتطلب جراحة. إذا كنت حاملا وتعانين من أي أعراض<br/>للفتق ، فمن المهم التحدث إلى مقدم الرعاية الصحية الخاص بك لتحديد أفضل مسار للعمل الحتياجاتك وظروفك الفردية.<br/>د. زيد عمر مليباري<br/>زميل البورد األوروبي لجراحة الفتوق وجدار البطن<br/>أستاذ الجراحة العامة المساعد، كلية الطب بجامعة تبوك</p>",
+    "en": "<p><strong>What is a hernia?</strong></p>\n<p>A hernia is a common medical condition in which an organ or tissue bulges through a weak or damaged area of the abdominal wall. This wall is made up of several layers, starting with the skin on the outside and ending with the peritoneum, the membrane that lines the inner body cavity and covers most of the internal organs, such as the liver and the intestines.</p>\n<p>There are different types of hernias, generally classified by where they occur in the body. These include the umbilical hernia (around the navel), the epigastric hernia (the area between the lower tip of the breastbone and the navel), the inguinal hernia (where the thigh meets the trunk), and others.</p>\n<p>The most common types in pregnant women are umbilical and epigastric hernias. This is because the area around the navel is a natural weak point in everyone’s abdominal wall, and if the abdominal wall cannot withstand the pressure inside the abdomen during pregnancy, a hernia will develop.</p>\n<p>The inguinal hernia was once thought to be common in pregnant women, but recent studies have shown that most symptoms resembling an inguinal hernia during pregnancy are not caused by a hernia at all, but by a condition called round ligament varicosities, which is linked to pregnancy. It usually resolves on its own after delivery and rarely needs treatment or surgery.</p>\n<p><strong>Symptoms</strong></p>\n<p>The symptoms of a hernia during pregnancy can vary depending on its location and severity. In most cases the hernia causes no symptoms at all, but some common symptoms include pain or discomfort in the affected area, a visible or palpable swelling or lump, and a feeling of pressure or heaviness in the abdomen. In some cases a hernia can cause complications such as bowel obstruction and strangulation, or trapped fatty tissue, which need urgent medical care, but these are rare.</p>\n<p><strong>Treatment</strong></p>\n<p>The treatment options for a hernia during pregnancy depend on how severe the condition is. In most cases the symptoms can be controlled with conservative measures, such as wearing supportive garments or belts to help relieve pressure on the affected area. After pregnancy and delivery, the condition is assessed again and the appropriate treatment is decided. Surgery may be needed in more severe cases, but surgery during pregnancy is usually reserved for emergencies only, because it may carry some risks for both mother and baby.</p>\n<p><strong>In conclusion</strong></p>\n<p>A hernia is a common medical condition that many pregnant women may experience. Although a hernia can be bothersome and even painful, most cases can be managed with conservative measures and do not require surgery. If you are pregnant and have any symptoms of a hernia, it is important to talk to your healthcare provider to decide on the best course of action for your individual needs and circumstances.</p>\n<p>Dr. Zaid Omar Malaibari<br/>Fellow of the European Board of Hernia and Abdominal Wall Surgery<br/>Assistant Professor of General Surgery, Faculty of Medicine, University of Tabuk</p>"
+   },
+   "featured_image": null,
+   "published_at": "2023-05-15 15:23:26",
+   "show_in_topics": true,
+   "show_on_home": false,
+   "home_sort": 0
+  },
+  {
+   "wp_id": 839,
+   "wp_author": 1,
+   "slug": "inguinal-hernia",
+   "title": {
+    "ar": "الفتق الإربي",
+    "en": "Inguinal Hernia"
+   },
+   "author_name": {
+    "ar": "د. طارق جابر",
+    "en": "Dr. Tariq Jaber"
+   },
+   "member": "president",
+   "content": {
+    "ar": "<p>من اكثر المشاكل الجراحية شيوعاً في العالم و من أكثر دواعي التنويم في أقسام الجراحة فتوق جدار البطن بمختلف أنواعها و اللتي تحدث عندما تخرج او تبرز بعض الأنسجة أو الأعضاء من مكانها الطبيعي في البطن الى الخارج من خلال ضعف او ثغرة في جدار البطن.<br/>و في الولايات المتحدة وحدها يُجرى سنوياً مليون عملية جراحية لإصلاح فتوقات جدار البطن و ثمانون في المئة منها عمليات إصلاح فتوق اربية، فما هي الفتوق الإربية ؟<br/>المنطقة الإربية هي من إلتقاء أسفل البطن بأعلى الفخذ علي جانبي العانة، و هي تمتاز بتركيب داخلي معين يحتوي على نقاط ضعف قد تكون مكان لتكون الفتوقات، هذه النقاط هي القناة الإربية أسفل البطن التي يمر من خلالها الحبل المنوي عند الرجال أو أحد أربطة الرحم عند النساء. منطقة الضعف الأخرى هي القناة الفخذية اعلى الفخذ بمحاذاة الوريد و الشريان الفخذيين.<br/>إن الفتق الأربي منتشر لدرجة ان اكثر من ربع الذكور في العالم تقريباً سوف يكونون هذا النوع من الفتق في حياتهم في مرحلة ما بينما تنزل هذه النسبة عند الإناث الى عشر مثيلتها عند الذكور.<br/>قد يتكون الفتق الإربي مبكراً جداً عند الولادة او في سن مبكرة نتيجة عيب خلقي و قد يتكون في مراحل متقدمة من العمر نتيجة تراكم الضغوط على جدار البطن و ضعف العضلات.<br/>من العوامل اللتي قد تزيد من احتمال تكون الفتوق زيادة الضغط داخل تجويف البطن و هذه لها أسباب عدة كالكحة المزمنة و الإمساك المزمن و صعوبة و إنحباس البول نتيجة تضخم البروستاتا و الحمل. ان هذه العوامل لا تزيد من احتمال الإصابة بالفتق فقط بل أيضاً تزيد من إحتمال فشل عمليات اصلاحه، و لذلك فمن الضروري علاج هذه المشاكل ما أمكن قبل الشروع في إجراء عملية لإصلاح الفتق.<br/>العلاج الوحيد المتاح للفتق هو الإصلاح الجراحي، و لكن قد يرى الجراح انه من المناسب تأجيل العملية و متابعتها اذا كان الفتق صغير جدا و لا يسبب اي أعراض، او اذا كان المريض بحاجة الى مزيد من التحضير لكن تبقى الجراحة هي الحل النهائي و الوحيد. إن عدم إصلاح الفتق في الوقت المناسب و بطريقة اختيارية قد يؤدي الى كبر حجم الفتق مع الوقت مما يجعل علاجه اصعب تقنياً او يؤدي الى حدوث مضاعفات مثل إنحباس وإنعزاق الفتق و هذا يتطلب عملية طارئة في ظروف قد لا تكون مثالية لإصلاح الفتق مما يرفع نسبة المضاعفات سبعة أضعاف حسب الدراسات العلمية.<br/>يمكن إصلاح الفتق بالطرق الجراحية التقليدية او بالجراحة المنظارية، اما الفرق بينهما و مميزات كل منهما فهو موضوع مقالنا القادم.</p>\n<img alt=\"\" src=\"/assets/media/2023/06/WhatsApp-Image-2023-02-17-at-08.34.10-1.jpeg\"/>\n<blockquote><a href=\"https://drtjteam.com/الفتق-الإربي/\">الفتق الإربي</a></blockquote>",
+    "en": "<p>Abdominal wall hernias of all types are among the most common surgical problems in the world and one of the most frequent reasons for admission to surgical wards. They occur when some tissues or organs leave or bulge out of their normal place in the abdomen through a weakness or gap in the abdominal wall.<br/>In the United States alone, one million operations are performed every year to repair abdominal wall hernias, and eighty per cent of them are inguinal hernia repairs. So what are inguinal hernias?<br/>The groin is where the lower abdomen meets the upper thigh on either side of the pubic bone. It has a particular internal structure that contains weak points where hernias can form. These points are the inguinal canal in the lower abdomen, through which the spermatic cord passes in men, or one of the ligaments of the uterus in women. The other weak area is the femoral canal at the top of the thigh, alongside the femoral vein and artery.<br/>The inguinal hernia is so common that more than a quarter of men in the world will develop this type of hernia at some point in their lives, while in women the rate falls to about a tenth of that in men.<br/>An inguinal hernia may form very early, at birth or at a young age, because of a congenital defect, or it may form later in life as pressure on the abdominal wall builds up and the muscles weaken.<br/>Factors that may increase the likelihood of a hernia include raised pressure inside the abdominal cavity, which has several causes, such as a chronic cough, chronic constipation, difficulty passing urine or urinary retention due to an enlarged prostate, and pregnancy. These factors not only increase the risk of developing a hernia, they also increase the risk that its repair will fail. It is therefore essential to treat these problems as far as possible before going ahead with a hernia repair.<br/>The only available treatment for a hernia is surgical repair. However, the surgeon may consider it appropriate to postpone the operation and monitor the hernia if it is very small and causes no symptoms, or if the patient needs further preparation; but surgery remains the final and only solution. Failing to repair a hernia at the right time as a planned operation may allow it to grow larger over time, making it technically harder to treat, or may lead to complications such as incarceration and strangulation of the hernia. These require emergency surgery in conditions that may not be ideal for a hernia repair, which raises the complication rate sevenfold according to scientific studies.<br/>A hernia can be repaired with traditional open surgery or with laparoscopic surgery. The difference between them, and the advantages of each, will be the subject of our next article.</p>\n<img alt=\"\" src=\"/assets/media/2023/06/WhatsApp-Image-2023-02-17-at-08.34.10-1.jpeg\"/>\n<blockquote><a href=\"https://drtjteam.com/الفتق-الإربي/\">Inguinal hernia</a></blockquote>"
+   },
+   "featured_image": null,
+   "published_at": "2023-06-07 16:19:50",
+   "show_in_topics": true,
+   "show_on_home": false,
+   "home_sort": 0
+  },
+  {
+   "wp_id": 892,
+   "wp_author": 9,
+   "slug": "inguinal-hernia-how-and-when",
+   "title": {
+    "ar": "الفتق الإربي .. كيف ومتى ؟!",
+    "en": "Inguinal Hernia: How and When?"
+   },
+   "author_name": {
+    "ar": "د. طلال الخويطر",
+    "en": "Dr. Talal Al-Khowaiter"
+   },
+   "member": "د-طلال-الخويطر",
+   "content": {
+    "ar": "<p>الفتق الإربي .. كيف ومتى ؟!</p><p> <a href=\"/د-طلال-الخويطر/\"> د. طلال الخويطر</a></p><p>عندما يبدأ المرئ بالشعور بألم في أسفل البطن إلى الجهة اليمنى أو اليسرى من فوق العانة ، لا سيما إذا ترافق ذلك الألم بوجود انتفاخ يبرز للخارج مع الكحة أو العطاس، حينها لابد أن يتبادر إلى الذهن أن هذه الأعراض قد تكون على الأغلب بسبب فتق إربي. ربما جميع ما سبق ذكره هنا لا يعني بالضرورة وجود ذلك الفتق، ولكن على أقل تقدير يجب وضع هذا التشخيص بالحسبان .</p><p>في مهنة الطب ، يحاول الطبيب جاهداً جمع الأدلة والبراهين التي تؤيد حكماً مبدئياً تبادر إلى ذهنه عندما طرق باب عيادته إنسان حضر لطلب العلاج. من هذه الأدلة في حالتنا هذه أن يترافق هذا الألم أو الانتفاخ مع بعض الأسباب المعروفة لهذه المشكلة مثل صعوبات التبول أو التبرز -أكرمكم الله- كحالات تضخم البروستاتا أو حالات الإمساك المزمن، وكذلك الكحة المزمنة في مرضى الربو أو المدخنين ، علاوة على وجود مسببات أخرى كالأورام الباطنية والأسباب الوراثية مثل أمراض الأنسجة أو التشوهات الخلقية وغيرها. الجدير بالذكر أن أحد أهم الأسباب التي اكتشفها الطب الحديث أن مجموعة غير قليلة من الناس يولدون بتشوه خلقي في هذه المنطقة والذي بدوره يؤدي إلى ظهور الفتق الإربي في مراحل مبكرة من العمر.</p><p>وبعد ذكر ما سبق ، يأتي السؤال هنا الحقيقي بماذا نعني بالفتق الإربي ؟! وباختصار شديد أجيب بأن الفتق الإربي هو خروج الأعضاء الداخلية والأحشاء في تجويف البطن من غلافها الخارجي باتجاه العانة وربما إلى كيس الصفن الذي يحوي الخصيتين في الرجال بسبب ضعف أغشية البطن وعضلاته المكونة لهذا الغلاف. قد يبدأ الأمر بسيطاً في بادئ الأمر، آلام بسيطة محتملة ويتعايش الإنسان معها ربما لسنوات ، لكنها تزيد مع الوقت والجهد وتبدأ المشكلة في التفاقم يوماً بعد يوم . ومن أخطر الأشياء التي من الممكن حدوثها ، أن تنزلق الأمعاء -الدقيقة أو الغليظة على حد سواء- أن تنزلق إلى خارج تجويف البطن إلى ما نسميه بكيس الفتق وبالتالي تختنق فيه وتنقص عنها التغذية الدموية بالتدريج وتتحول المشكلة إلى حالة جراحية طارئة لا تحتمل التأخير. ختاماً ، الفتق الإربي حالة جراحية تستدعي مراجعة العيادات الجراحية لطلب المشورة لأن الحل الأمثل بكل الأحوال هو الإصلاح الجراحي ،، دمتم بود،، </p>",
+    "en": "<p>Inguinal Hernia: How and When?!</p><p> <a href=\"/en/د-طلال-الخويطر/\"> Dr. Talal Al-Khowaiter</a></p><p>When a person begins to feel pain in the lower abdomen, to the right or left above the pubic bone, especially if that pain comes with a swelling that pushes outwards when coughing or sneezing, it should come to mind that these symptoms are most likely caused by an inguinal hernia. All of this does not necessarily mean that a hernia is present, but at the very least this diagnosis must be considered.</p><p>In the medical profession, the doctor works hard to gather evidence that supports the initial impression formed when a patient knocks on the clinic door seeking treatment. In our case, part of that evidence is when the pain or swelling is accompanied by some of the known causes of this problem, such as difficulty passing urine or stools, as in an enlarged prostate or chronic constipation, or a chronic cough in people with asthma or smokers. There are also other causes, such as abdominal tumours and hereditary causes, including connective tissue diseases, congenital defects and others. It is worth mentioning that one of the most important causes discovered by modern medicine is that a sizeable group of people are born with a congenital defect in this area, which in turn leads to an inguinal hernia appearing early in life.</p><p>Having said that, the real question is: what do we mean by an inguinal hernia?! Put very simply, an inguinal hernia is when the internal organs and contents of the abdominal cavity push out of their outer covering towards the pubic area, and possibly into the scrotum, which holds the testicles in men, because the membranes and muscles that make up this covering have weakened. It may start off simply, with mild, bearable pain that a person may live with for years, but it gets worse with time and effort, and the problem grows day by day. One of the most dangerous things that can happen is that the bowel, whether the small or the large intestine, slips out of the abdominal cavity into what we call the hernia sac, becomes trapped there and gradually loses its blood supply, turning the problem into a surgical emergency that cannot wait. In conclusion, an inguinal hernia is a surgical condition that calls for a visit to a surgical clinic for advice, because the best solution in every case is surgical repair. With best wishes.</p>"
+   },
+   "featured_image": null,
+   "published_at": "2023-06-18 12:08:14",
+   "show_in_topics": true,
+   "show_on_home": false,
+   "home_sort": 0
+  },
+  {
+   "wp_id": 906,
+   "wp_author": 1,
+   "slug": "sports-hernia",
+   "title": {
+    "ar": "الفتق الرياضي",
+    "en": "Sports Hernia"
+   },
+   "author_name": {
+    "ar": "د. طارق جابر",
+    "en": "Dr. Tariq Jaber"
+   },
+   "member": "president",
+   "content": {
+    "ar": "<img alt=\"\" src=\"/assets/media/2023/07/image-2.png\"/>",
+    "en": "<img alt=\"\" src=\"/assets/media/2023/07/image-2.png\"/>"
+   },
+   "featured_image": null,
+   "published_at": "2023-07-03 12:13:32",
+   "show_in_topics": true,
+   "show_on_home": false,
+   "home_sort": 0
+  },
+  {
+   "wp_id": 26,
+   "wp_author": 1,
+   "slug": "الفتق-الداخلي",
+   "title": {
+    "ar": "الفتق الداخلي",
+    "en": "Internal Hernia"
+   },
+   "author_name": {
+    "ar": "د. طارق جابر",
+    "en": "Dr. Tariq Jaber"
+   },
+   "member": "president",
+   "content": {
+    "ar": "<p>يحدث <a href=\"https://drtjteam.com/internal-hernia/\">الفتق</a> نتيجة وجود أو تكون ثغرة في نسيج ما تمر وتبرز من خلاله أنسجة أخرى أو أعضاء من مكانها إلى الجانب الآخر من الثغرة. في حالة فتوق جدار البطن فإن الثغرة قد تكون في مناطق مختلفة في الجدار العضلي للبطن، مثل السرة أو أعلى الفخذ، ومعظم الناس يعرفون هذه الأنواع من الفتوق، لكن يستغرب البعض عند سماعهم مصطلح الفتق الداخلي. الفتق الداخلي يحدث داخل تجويف البطن، وهو شبيه بالفتق الخارجي من حيث المبدأ، إذ يتطلب حدوثه وجود ثغرة تمر من خلالها أنسجة لكن في هذه الحالة لن يكون هناك بروز ظاهر، وما سيجلب الانتباه هو الآلام أو المضاعفات الناتجة عن الانفتاق، وما يصحبه من انحباس وانعزاق للأنسجة المارة من خلال الفتق. ومثل الفتوق الخارجية أيضا، فإن الفتوق الداخلية قد تحدث من خلال ثغرات خلقية أو محدثة، إذ يحتوي التجويف البطني على مناطق ونقاط عدة يمكن أن تشكل ممرا لأنسجة البطن، كالأمعاء والدهون، كما أن بعض الجراحات والحوادث يمكن أن تحدث تغييرا يشكل موضعا محتملا لتكون فتق داخلي. ومن أكثر أنواع الفتوق الداخلية شيوعا في هذا الوقت تلك التي تحدث بعد عمليات تغيير المسار التقليدي، إذ تبلغ نسبتها 3% إلى 5% من عمليات تغيير المسار، وتحدث لوجود تقاطع بين أجزاء من الأمعاء، مشكلة فراغا لا يظهر في وقت العملية، ولكن بعد ذوبان الشحوم تبتعد الأمعاء المتقاطعة والمتجاورة عن بعضها قليلا، مكونة ثغرة تمثل موضعا محتملا لمرور أمعاء أخرى من خلاله، مكونة فتقا داخليا، ولهذا يعمد الجراحون إلى إغلاق هذه المناطق تفاديا لنشوء الفتق. إن حدوث الفتق بحد ذاته ليس هو ما يسبب الأعراض، لكن انحباس الأنسجة والأمعاء بصفة خاصة هو ما يسبب الأعراض من ألم ومغص قد يتطور إلى انسداد في الأمعاء، مع ما يصاحب ذلك من تقيؤ وإمساك، وقد يسوء الأمر ويحدث اختناق للأمعاء وموات لها نتيجة انحباس الدم، ويتحول الأمر إلى حالة طارئة قد تكون خطرة. مما يصعب تشخيص الفتق الداخلي غياب أي أدلة مباشرة له بالفحص السريري، وما يدل على حدوثه هو بعض الأعراض غير المبررة كانسداد الأمعاء وآلام البطن، سواء الحادة أو المتكررة. ويتم التشخيص بعمل الأشعات، وتعتبر الأشعة المقطعية هي الفحص الأفضل لتشخيص الحالة. نادرا وفي أنواع معينة من الفتوق الداخلية في الحوض يمكن تشخيص الفتق ولمسه بالفحص الداخلي الشرجي أو المهبلي. وكباقي أنواع الفتوق فإن العلاج يكون جراحيا، سواء بالمنظار أو بالفتح، ويشمل إخراج الأنسجة أو الأعضاء من فتحة الفتق أو استئصال بعضها إذا تطلب الأمر، وإغلاق فتحة الفتق بالخيوط الجراحية. وهنا لا تستخدم الشبكة أو الرقعة إلا في حالات خاصة قليلة جدا، وفي مواضع معينة فقط.</p>\n<blockquote><p><a href=\"https://drtjteam.com/internal-hernia/\">الفتق الداخلي</a></p></blockquote>",
+    "en": "<p>A <a href=\"https://drtjteam.com/internal-hernia/\">hernia</a> occurs when there is, or develops, a gap in a tissue through which other tissues or organs pass and bulge from their place to the other side of the gap. In abdominal wall hernias, the gap may be in different parts of the muscular wall of the abdomen, such as the navel or the top of the thigh. Most people know these types of hernias, but some are surprised when they hear the term “internal hernia”. An internal hernia occurs inside the abdominal cavity. In principle it is similar to an external hernia, as it requires a gap through which tissues pass, but in this case there is no visible bulge; what draws attention is the pain or complications caused by the herniation, along with the incarceration and strangulation of the tissues passing through the hernia. Like external hernias, internal hernias may occur through congenital or acquired gaps. The abdominal cavity contains several areas and points that can form a passage for abdominal tissues, such as the intestines and fat, and some operations and injuries can cause changes that create a possible site for an internal hernia. One of the most common types of internal hernia today is the one that occurs after conventional gastric bypass surgery, affecting 3% to 5% of bypass operations. It happens because parts of the intestine cross each other, creating a space that is not apparent at the time of the operation. After the fat melts away, the crossing and neighbouring loops of intestine move slightly apart, forming a gap that becomes a possible passage for other loops of intestine, creating an internal hernia. This is why surgeons close these areas to prevent a hernia from forming. The hernia itself is not what causes the symptoms; it is the trapping of tissues, and of the intestine in particular, that causes symptoms such as pain and colic, which may progress to bowel obstruction with vomiting and constipation. Things may get worse, with strangulation and death of the bowel due to the loss of its blood supply, turning the situation into a potentially dangerous emergency. What makes an internal hernia hard to diagnose is the absence of any direct signs on clinical examination; what points to it are some unexplained symptoms, such as bowel obstruction and abdominal pain, whether acute or recurrent. Diagnosis is made with imaging, and a CT scan is considered the best test to diagnose the condition. Rarely, in certain types of internal pelvic hernia, the hernia can be diagnosed and felt on rectal or vaginal examination. As with other types of hernia, treatment is surgical, either laparoscopic or open. It involves freeing the tissues or organs from the hernia opening, or removing some of them if needed, and closing the hernia opening with surgical sutures. Here a mesh or patch is used only in a very few special cases, and only in certain locations.</p>\n<blockquote><p><a href=\"https://drtjteam.com/internal-hernia/\">Internal hernia</a></p></blockquote>"
+   },
+   "featured_image": null,
+   "published_at": "2022-08-21 17:36:52",
+   "show_in_topics": true,
+   "show_on_home": true,
+   "home_sort": 2
+  },
+  {
+   "wp_id": 628,
+   "wp_author": 5,
+   "slug": "abdominal-wall",
+   "title": {
+    "ar": "فصل مكونات جدار البطن",
+    "en": "Abdominal Wall Component Separation"
+   },
+   "author_name": {
+    "ar": "د حسام زهير عدي",
+    "en": "Dr. Hussam Zuhair Adi"
+   },
+   "member": "dr-hussam-adi",
+   "content": {
+    "ar": "<p><strong>إصلاح فتق جدار البطن باستخدام تقنية فصل مكونات جدار البطن</strong></p>\n<p> يهدف اصلاح فتق جدار البطن إلى إعادة شكل ووظيفة البطن. وبشكل عام فإن الفتوق الأصغر من 5 سم يمكن إصلاحها بسهولة دون شد مع أو بدون وضع شبكة علما” أن وضع الشبكة أفضل لتقليل نسبة النكس (عودة الفتق مرة ثانية). بينما الفتوق الأكبر (&gt;10 سم) تحتاج الى تقنيات جراحية إضافية لضمان إغلاق فوهة الفتق بشكل كامل قبل وضع الشبكة لضمان اصلاح وظيفة جدار البطن.</p>\n<p>ومن أجل لك تم تطوير تقنية فصل مكونات جدار البطن العضلية حيث أن جدار البطن الجانبي يتكون من ثلاث عضلات كبيرة و مسطحة في كل جانب. يمكن فصل العضلة الأمامية عن العضلتين الخلفيتين ويسمى الفصل الأمامي وهي الطريقة القديمة واستخدامها قليل حيث إنها قد تؤدي إلى نقص التغذية الدموية لجلد البطن مما يتسبب في تنخر الجلد. والطريقة الثانية والمستخدمة حاليا” هي الفصل الخلفي حيث يتم فصل عضلات جدار البطن الثلاث عن طبقة الصفاق البريتواني (الطبقة الداخلية المغلفة للبطن من الداخل) وبالتالي يصبح من الممكن خياطتها في الخط الناصف وثم يتم و ضع شبكة كبيرة بينها و بين العضلات و بذلك يصبح من السهل إعادة خياطة الخط الناصف (الخط الأبيض بين عضلات كل جانب). وهذا يساعد على تقليل نسبة التهاب الشبكة كونها مثبتة عميقا” بعيدا” عن الجلد. وليس من الضروري إجراء فصل المكونات على كل جانب، بل ممكن في جانب واحد في حال فوهة الفتق ليست كبيرة جدا”. يمكن إجراء الفصل عن طريق جراحة المناظير أو الفتح الجراحي للفتوق الكبيرة والتي تحتاج إلى استئصال قسم من الجلد الزائد.</p>\n<p>هذا النوع من العمليات الطويلة يتطلب مهارة جراحية وخبرة ويفضل إجراؤها من قبل جراح متمرس لتقليل نسبة النكس و المضاعفات مثل التهاب الجروح و الشبكة أو أذية الأمعاء أو نقص تغذية عضلات جدار البطن.</p>\n<p>د حسام زهير عدي</p>\n<p>استشاري جراحة عامة و المناظير</p>\n<p>رئيس مركز جراحة السمنة و المناظير المتقدمة</p>\n<p>مشفى الملك سلمان للقوات المسلحة- تبوك</p>\n<p>Mobile: 0502075839</p>\n<p>Email: <a href=\"mailto:hussamadi73@hotmail.com\">hussamadi73@hotmail.com</a> </p>\n<p>Facebook: Hussam Adi</p>",
+    "en": "<p><strong>Abdominal wall hernia repair using the component separation technique</strong></p>\n<p> The aim of abdominal wall hernia repair is to restore the shape and function of the abdomen. In general, hernias smaller than 5 cm can easily be repaired without tension, with or without a mesh, although placing a mesh is better for reducing the recurrence rate (the hernia coming back). Larger hernias (&gt;10 cm), however, need additional surgical techniques to make sure the hernia opening is closed completely before the mesh is placed, so that the function of the abdominal wall is restored.</p>\n<p>For this purpose, the technique of separating the muscular components of the abdominal wall was developed. The side of the abdominal wall is made up of three large, flat muscles on each side. The front muscle can be separated from the two muscles behind it; this is called anterior separation. It is the older method and is rarely used, as it may reduce the blood supply to the skin of the abdomen and cause skin necrosis. The second method, used today, is posterior separation, in which the three abdominal wall muscles are separated from the peritoneal layer (the inner layer lining the abdomen). This makes it possible to stitch it in the midline, and a large mesh is then placed between it and the muscles, which makes it easy to stitch the midline (the white line between the muscles of each side) back together. This helps reduce the rate of mesh infection, because the mesh is fixed deep, far from the skin. Component separation does not have to be done on both sides; it can be done on one side if the hernia opening is not very large. The separation can be performed laparoscopically, or through open surgery for large hernias that require removing some of the excess skin.</p>\n<p>This kind of long operation requires surgical skill and experience, and it is best performed by an experienced surgeon to reduce the rate of recurrence and complications such as wound and mesh infection, bowel injury or reduced blood supply to the abdominal wall muscles.</p>\n<p>Dr. Hussam Zuhair Adi</p>\n<p>Consultant in General and Laparoscopic Surgery</p>\n<p>Head of the Center for Bariatric and Advanced Laparoscopic Surgery</p>\n<p>King Salman Armed Forces Hospital, Tabuk</p>\n<p>Mobile: 0502075839</p>\n<p>Email: <a href=\"mailto:hussamadi73@hotmail.com\">hussamadi73@hotmail.com</a> </p>\n<p>Facebook: Hussam Adi</p>"
+   },
+   "featured_image": null,
+   "published_at": "2023-05-07 14:41:21",
+   "show_in_topics": true,
+   "show_on_home": false,
+   "home_sort": 0
+  },
+  {
+   "wp_id": 832,
+   "wp_author": 8,
+   "slug": "surgical-nets",
+   "title": {
+    "ar": "الشبكات الجراحية",
+    "en": "Surgical Meshes"
+   },
+   "author_name": {
+    "ar": "د. فراس محمد الصناع",
+    "en": "Dr. Feras Mohammed Al-Sanaa"
+   },
+   "member": "dr-feras-mohammed",
+   "content": {
+    "ar": "<p>يتسائل الكثير من المراجعين الذين سيخضعون لعمليات اصلاح الفتق عن الشبكة الجراحية او (الرقعة)، فما هي الشبكة الجراحية ، مافائدتها ، ما أنواعها وما أضرارها ؟<br/>الشبكة الجراحية هي عبارة عن رقاقة طبية معقمة منسوجة توضع فوق عضلات البطن أو بين العضلات أو أسفلها حيث تُثّبت لتتماسك مع الأنسجة وتكون جزء منها وذلك لتقوية وتدعيم جدار البطن. هناك العديد من الأنواع لهذه الشبكات الجراحية ، فمنها ماهو دائم وآخر قابل للذوبان حيث يختفي بعد أن يقوم بتدعيم الانسجة. كما تختلف مقاساتها و المواد المصنوعة منها كالبولي بروبلين وغيرها.</p>\n<p>والهدف من وضع الشبكة الجراحية أثناء عملية الفتق هو تقليل نسبة رجوع الفتق مقارنة بعمليات إصلاح الفتق بالخياطة فقط .<br/>بشكل عام يُعتبر استخدام الشبكات الجراحية في عمليات الفتق آمناً وذلك بناءً على التوصيات والأبحاث العلمية كما أن أضرارها ومشاكلها قد تكون قليلة نسبياً ومنها الآلام المزمنة ، حدوث الالتصاقات والانسدادات المعوية ، انكماش الشبكة و تجمع السوائل حول الشبكة أو التهابها ولكل منها طرق مختلفة للتعامل معها.</p>\n<p>وأخيراً وليس آخراً ، يتم اختيار وضع الشبكة في عمليات الفتق أو عدم وضعها بناء على تقييم الجراح المختص للحالة المرضية والأخذ بعين الاعتبار نوع ومكان وحجم الفتق و الوضع الصحي العام للمريض وذلك للحصول على افضل النتائج .</p>\n<p>تمنياتي للجميع بدوام الصحة والعافية.</p>\n<p>د. فراس محمد الصناع</p>\n<p>استشاري جراحة</p>",
+    "en": "<p>Many patients who are about to have a hernia repair ask about the surgical mesh, or “patch”. What is a surgical mesh, what is it for, what types are there, and what are its risks?<br/>A surgical mesh is a sterile, woven medical sheet that is placed over, between or under the abdominal muscles, where it is fixed so that it bonds with the tissues and becomes part of them, strengthening and reinforcing the abdominal wall. There are many types of surgical mesh: some are permanent and others are absorbable, disappearing after they have reinforced the tissues. They also vary in size and in the materials they are made of, such as polypropylene and others.</p>\n<p>The purpose of placing a surgical mesh during a hernia operation is to reduce the rate of hernia recurrence compared with repairs done with sutures alone.<br/>In general, the use of surgical mesh in hernia operations is considered safe, based on scientific recommendations and research, and its risks and problems are relatively few. They include chronic pain, adhesions and bowel obstruction, shrinkage of the mesh, and fluid collecting around the mesh or infection of it, and each of these has different ways of being managed.</p>\n<p>Last but not least, the decision to place a mesh in a hernia operation or not is made on the basis of the specialist surgeon’s assessment of the condition, taking into account the type, location and size of the hernia and the patient’s general health, in order to achieve the best results.</p>\n<p>Wishing everyone lasting health and wellbeing.</p>\n<p>Dr. Feras Mohammed Al-Sanaa</p>\n<p>Consultant Surgeon</p>"
+   },
+   "featured_image": null,
+   "published_at": "2023-06-07 15:55:49",
+   "show_in_topics": true,
+   "show_on_home": false,
+   "home_sort": 0
+  },
+  {
+   "wp_id": 853,
+   "wp_author": 1,
+   "slug": "hernia-repair-and-bariatric-surgery",
+   "title": {
+    "ar": "اصلاح الفتق و جراحة السمنة",
+    "en": "Hernia Repair and Bariatric Surgery"
+   },
+   "author_name": {
+    "ar": "د. طارق جابر",
+    "en": "Dr. Tariq Jaber"
+   },
+   "member": "president",
+   "content": {
+    "ar": "<img alt=\"\" src=\"/assets/media/2023/06/WhatsApp-Image-2023-02-17-at-08.26.06-1.jpeg\"/>\n<p>مشكلة واحدة لا تكفي …مشكلتان كثير<br/>هل يمكن ضرب عصفورين بحجر</p>\n<p>مع التطور الهائل في الطب في العصر الحديث و التحسن الكبير في مستوى الحياة، لجزء من البشر على الأقل، اصبح الإنسان يبلغ أعماراً أطول مما بلغ اسلافه. مراكماً المزيد من الأمراض المزمنة و خاضعاً بذلك في المتوسط لعدد أكبر من العمليات الجراحية مقارنة بما لما كان الحال مع ابيه و جده.<br/>هذا كله جعل الجراحين يواجهون نوعية أشد تعقيداً من الفتوق و بأعداد أكبر خصوصاً ان عشر العمليات الجراحية التقليدية تقريباً تنتهي بفتق صغير أو كبير و الأرقام تصبح أكبر مع تكرار العمليات.<br/>و من جهة أخرى و نتيجة التطور الحاصل في حياة الناس و تغير عاداتهم و أنماط غذائهم اصبح الناس اكثر سمنة و أصبحت السمنة اقرب ما تكون الى الوباء الذي هو في مد و انتشار و بوتيرة سريعة و بدون اي بوادر على انحساره في القريب المنظور، حتى أصبح إثنين من كل ثلاثة أشخاص في بلد كالسعودية يعانون من زيادة في الوزن أحدهما يعاني من السمنة .<br/>إذا أخذنا الحقيقتين السابقتين في الإعتبار فمن الطبيعي ان يكون هناك عدد كبير من المرضى الذين يعانون من السمنة و لديهم فتق او أكثر بحاجة الى إصلاح، و هؤلاء كشريحة هم موضوع مقالنا اليوم.<br/>فما هي المشكلة في حدوث الفتق مع السمنة المفرطة، و هل هذا يغير طريقة العلاج ؟. الإجابة نعم<br/>ان ذوي الأوزان العالية في الأساس معرضون اكثر من غيرهم لتكوين فتوقات جدار البطن سواء نجمت نتيجة جراحة او بدون، و كذلك فقد ثبت في العديد من الدراسات العلمية ان لديهم احتمالية أكبر لفشل عمليات إصلاح الفتق و رجوعه. هذا غير أن عملية الفتق تصبح قد تقنياً مستحيلة.<br/>لذلك يصبح من الضروري انقاص الوزن بشكل حقيقي قبل الشروع في علاج الفتاق. و بما ان الشريحة الأكبر من الناس حسب الدراسات العملية تخفق في الخروج من دائرة السمنة بالطرق التقليدية و تحتاج الى مساعدة إضافية فإن الكثير منهم يلجؤون الى جراحة السمنة كحل سريع و فعال و مضمون، وهنا يبرز السؤال المهم و المتكرر، هل نستطيع عمل العمليتين في نفس الوقت ام الأفضل ان نبدأ بعملية السمنة، و ماذا لو كان المريض يعاني من أعراض مزعجة من وجود الفتق.<br/>الإجابة هي انه يمكن عمل العمليتين في نفس الوقت اذا كان الفتق صغيراً و في مكان مناسب لا يضيف الكثير من التعقيد للعملية و يفضل كثير من الجراحين اللجوء الى هذا الخيار مع عمليات التكميم و ليس مع عمليات تغير المسار خصوصاً اذا كان الجراح سوف يستخدم شبكة او رقعة صناعية.<br/>اما في حالة الفتوق الكبيرة أو المعقدة أو البعيدة و في حالة السمنة العملاقة ، فالخيارالأفضل هو عمل عملية السمنة أولاً و عدم العبث بالفتق و محتوياته، و الإنتظار الى ان تظهر نتائج عملية السمنة و ينزل وزن المريض و تصبح عملية إصلاح الفتق ممكنة.<br/>و في الحالات اللتي تتطلب إصلاح سريع للفتق قد يختار ألجراح اجراء العملية على عدة مراحل. المرحلة الأولى إصلاح مؤقت لمشكلة الفتاق ثم عمل عملية لإنقاص الوزن و أخيراً العودة بعد نزول الوزن و إجراء العملية النهائية لإصلاح الفتق.</p>\n<blockquote><a href=\"https://drtjteam.com/اصلاح-الفتق-و-جراحة-السمنة/\">اصلاح الفتق و جراحة السمنة </a></blockquote>",
+    "en": "<img alt=\"\" src=\"/assets/media/2023/06/WhatsApp-Image-2023-02-17-at-08.26.06-1.jpeg\"/>\n<p>One problem is enough… two is a lot<br/>Can we kill two birds with one stone?</p>\n<p>With the tremendous progress of modern medicine and the great improvement in living standards, for part of humanity at least, people now live longer than their ancestors did. They accumulate more chronic diseases and, on average, undergo more surgical operations than their fathers and grandfathers did.<br/>All of this means surgeons face more complex hernias, and in larger numbers, especially since roughly one in ten conventional operations ends with a small or large hernia, and the numbers rise as operations are repeated.<br/>On the other hand, as a result of changes in people’s lives, habits and diets, people have become heavier, and obesity has become something close to an epidemic that is spreading fast, with no sign of receding in the foreseeable future. In a country like Saudi Arabia, two out of every three people are now overweight, and one of them is obese.<br/>If we take these two facts into account, it is only natural that there is a large number of patients with obesity who have one or more hernias that need repair, and this group is the subject of today’s article.<br/>So what is the problem with a hernia in the presence of severe obesity, and does it change the treatment? The answer is yes.<br/>People with a high body weight are, to begin with, more likely than others to develop abdominal wall hernias, whether after surgery or not. Many scientific studies have also shown that they are more likely to have a failed hernia repair and a recurrence. On top of that, the hernia operation may become technically impossible.<br/>It therefore becomes necessary to lose a real amount of weight before starting hernia treatment. And since, according to studies, most people fail to break out of the cycle of obesity through conventional methods and need additional help, many of them turn to bariatric surgery as a fast, effective and reliable solution. This raises an important and frequent question: can both operations be done at the same time, or is it better to start with the bariatric operation? And what if the patient has troublesome symptoms from the hernia?<br/>The answer is that both operations can be done at the same time if the hernia is small and in a convenient location that does not add much complexity to the operation. Many surgeons prefer this option with sleeve gastrectomy rather than with gastric bypass, especially if the surgeon is going to use a synthetic mesh or patch.<br/>In the case of large, complex or distant hernias, and in cases of extreme obesity, the best option is to perform the bariatric operation first without interfering with the hernia and its contents, and to wait until the results of the bariatric surgery appear, the patient’s weight comes down and the hernia repair becomes possible.<br/>In cases that require a quick hernia repair, the surgeon may choose to perform the surgery in several stages: first, a temporary repair of the hernia; then a weight-loss operation; and finally, after the weight has come down, a return for the definitive hernia repair.</p>\n<blockquote><a href=\"https://drtjteam.com/اصلاح-الفتق-و-جراحة-السمنة/\">Hernia repair and bariatric surgery</a></blockquote>"
+   },
+   "featured_image": null,
+   "published_at": "2023-06-07 16:24:34",
+   "show_in_topics": true,
+   "show_on_home": false,
+   "home_sort": 0
+  },
+  {
+   "wp_id": 905,
+   "wp_author": 1,
+   "slug": "how-to-treat-hernia-resulting-from-surgeries",
+   "title": {
+    "ar": "كيف يعالج الفتق الناتج عن عمليات الجراحية ؟",
+    "en": "How Is an Incisional Hernia Treated?"
+   },
+   "author_name": {
+    "ar": "د. طارق جابر",
+    "en": "Dr. Tariq Jaber"
+   },
+   "member": "president",
+   "content": {
+    "ar": "<img alt=\"\" src=\"/assets/media/2023/07/image-1.png\"/>",
+    "en": "<img alt=\"\" src=\"/assets/media/2023/07/image-1.png\"/>"
+   },
+   "featured_image": null,
+   "published_at": "2023-07-03 12:12:26",
+   "show_in_topics": true,
+   "show_on_home": false,
+   "home_sort": 0
+  },
+  {
+   "wp_id": 617,
+   "wp_author": 4,
+   "slug": "inguinal-hernia-in-children",
+   "title": {
+    "ar": "الفتق الإربي عند الأطفال",
+    "en": "Inguinal Hernia in Children"
+   },
+   "author_name": {
+    "ar": "د ياسمين عبدالعزيز محمد يوسف",
+    "en": "Dr. Yasmeen Abdulaziz Mohammed Yousef"
+   },
+   "member": null,
+   "content": {
+    "ar": "<img alt=\"\" src=\"/assets/media/2023/05/image.png\"/>\n<p>الفتق الإربي – والمعروف أحيانا بالبعج- يظهر لدى الأطفال بشكل انتفاخ في منطقة الإربة (أسفل البطن) بشكل متغير. أي يظهر أحيانا ولا يظهر أحيانا. ويظهر غالبا عند الكحة أو مع اللعب والركض أو عند البكاء لدى الرضع.</p>\n<p>ويصيب الفتق الإربي الأولاد والبنات ، لكنه يصيب الأولاد أكثر. عادة تلاحظ الأم الفتق عند تغيير الحفاظ مع بكاء الطفل ويختفي لوحده عندما يهدأ الطفل أو حينما يكون نائما. أما في الأطفال الأكبر سنا فقد يلاحظون الانتفاخ بأنفسهم ويلفتون نظر الوالدين له.</p>\n<p>في هذه الحالات يجب مراجعة جراح أطفال للتأكد من وجود الفتق بالفحص الإكلينيكي ومن ثم تحديد موعد لإصلاحه جراحيا.</p>\n<p>في بعض الحالات يظهر الفتق بحجم كبير بحيث يصل الى كيس الصفن (مكان الخصية) ويكون مؤلما أو فيه احمرار. في هذه الحالات يجب مراجعة الطوارئ مباشرة لإعادة الفتق وجدولة جراحة اصلاح الفتق بشكل عاجل.</p>\n<p>سبب الفتق عند الأطفال مختلف عن سببه عند الكبار. إذ أن سبب الفتق عند الأطفال هو بقاء القناة الإربية مفتوحة بحيث تسمح بمرور الأمعاء وفي البنات قد تسمح بمرور المبيض داخل القناة مما يظهر بشكل انتفاخ. بينما في الكبار يكون سبب البعج ضعف أو تمزق في عضلات أسفل البطن. لذلك تختلف العملية المستخدمة لإصلاح الفتق.</p>\n<p>وتعمل غالبية عمليات الفتق الإربي كعمليات جراحة اليوم الواحد تحت التخدير العام. ويستثنى من ذلك الأطفال الخدج ومرضى الربو الذين يحتاجون الى ملاحظة كأطفال منومين مدة اربع وعشرون ساعة تقريبا بعد العملية.</p>\n<p>وتتراوح مدة النقاهة بعد العملية بين ثلاثة أيام الى أسبوعين قد يحتاج فيها الطفل الى مسكن بسيط مثل الفيفادول في الأيام الثلاثة الأولى.</p>\n<p>ولا يحتاج الجرح الى أي عناية خاصة إذ أن الخيوط المستخدمة تكون ذاتية التحلل.</p>\n<p>الفتق الإربي من مشاكل الأطفال الشائعة وعمليته من العمليات البسيطة الغير مقلقة طالما عملت في التوقيت المناسب وقبل أن يحدث مشاكل مثل انسداد في الفتق أو احمرار.</p>\n<p>نتنمنى لكم حياة صحية</p>\n<p>د ياسمين عبدالعزيز محمد يوسف</p>\n<p>استشاري جراحة الأطفال</p>\n<p>مدينة الملك عبدالعزيز للحرس الوطني بجدة</p>",
+    "en": "<img alt=\"\" src=\"/assets/media/2023/05/image.png\"/>\n<p>An inguinal hernia, sometimes known as a “rupture”, appears in children as a swelling in the groin (the lower abdomen) that comes and goes: it is visible at times and not at others. It usually appears when the child coughs, plays or runs, or when a baby cries.</p>\n<p>Inguinal hernias affect both boys and girls, but they are more common in boys. Usually the mother notices the hernia while changing the nappy when the baby is crying, and it disappears on its own when the baby calms down or is asleep. Older children may notice the swelling themselves and point it out to their parents.</p>\n<p>In these cases, a paediatric surgeon should be seen to confirm the hernia by clinical examination and then schedule a date for its surgical repair.</p>\n<p>In some cases the hernia is large and reaches the scrotum (where the testicle sits), and it is painful or red. In these cases the child must be taken straight to the emergency department so the hernia can be reduced and an urgent hernia repair scheduled.</p>\n<p>The cause of a hernia in children is different from its cause in adults. In children, the hernia is caused by the inguinal canal remaining open, allowing the intestine to pass through it, and in girls it may allow the ovary to pass into the canal, which shows up as a swelling. In adults, a rupture is caused by weakness or a tear in the lower abdominal muscles. This is why the operation used to repair the hernia is different.</p>\n<p>Most inguinal hernia operations are done as day surgery under general anaesthesia. The exceptions are premature babies and children with asthma, who need to stay in hospital for observation for about twenty-four hours after the operation.</p>\n<p>Recovery after the operation takes between three days and two weeks, during which the child may need a simple painkiller such as paracetamol for the first three days.</p>\n<p>The wound needs no special care, as the stitches used dissolve on their own.</p>\n<p>Inguinal hernia is a common problem in children, and its operation is simple and nothing to worry about, as long as it is done at the right time, before problems such as an obstructed or red hernia develop.</p>\n<p>We wish you a healthy life.</p>\n<p>Dr. Yasmeen Abdulaziz Mohammed Yousef</p>\n<p>Consultant Paediatric Surgeon</p>\n<p>King Abdulaziz Medical City, National Guard, Jeddah</p>"
+   },
+   "featured_image": null,
+   "published_at": "2023-05-04 15:50:25",
+   "show_in_topics": true,
+   "show_on_home": false,
+   "home_sort": 0
+  },
+  {
+   "wp_id": 27,
+   "wp_author": 3,
+   "slug": "herniaa",
+   "title": {
+    "ar": "فتق المفاغرة",
+    "en": "Anastomotic Hernia"
+   },
+   "author_name": {
+    "ar": "د.عبدالرحمن العتيبي",
+    "en": "Dr. Abdulrahman Al-Otaibi"
+   },
+   "member": null,
+   "content": {
+    "ar": "<p>مراجعة منهجية وتحليلية في استخدام الشبكات الصناعية (Synthetic Mesh) لمنع فتق المفاغرة (Parastomal Hernia)</p>\n<p>من العوامل المسببة لنشوء الفتق هو لجوء الجراح لعمل ثقب في جدار البطن وتحويل مجرى البراز عن طريق وضع مفاغرة من أجل إتمام عملية الشفاء في حالات استئصال اورام المستقيم أو أحيانا حالات انفجار رتوج القولون وغيرها من الدواعي.</p>\n<p>إحتمال حدوث فتق المفاغرة هو 30% وترتفع النسبة لتصل الى 50% بعد السنة الاولي من العملية. برغم ان عامل الزمن مهم لحدوث فتق المفاغرة، الا ان عوامل أخرى ذات صله مثل نوع الفغر، وما إذا كان مؤقت او دائم، المبالغة في توسيع ثقب المفاغرة عند تصميمها من قبل الجراح، وزن المريض وعمره، ازدياد ضغط البطن وغيرها من العوامل.</p>\n<p>لا يعاني المريض فقط من بروز جدار البطن بشكل ملحوظ، ولكن فتق المفاغرة يتسبب بمشاكل أخرى منها حدوث تسريب من كيس المفاغرة مع صعوبة ثباته، طفح في الجلد، انسداد في الأمعاء والذي قد يصل لمرحلة الغرغرينا.</p>\n<p>تستخدم الأدبيات الطبية عدة تصنيفات لفتق المفاغرة، اكثرها قبولا هو تصنيف مورينو-ماتياس Moreno-Matias classification والذي أصدره في سنة 2009،</p>\nالدرجة\nالتعريف\n0\nلا يوجد فتق، طبيعي\n1\nفتق مفاغرة يحتوي على الأمعاء المكونة للفغر\n2\nفتق مفاغرة يحتوي على الثرب (Omentum)\n3\nفتق مفاغرة يحتوي على أمعاء اخرى ليست مكونة للفغر\n<p>يتشابة فتق المفاغرة مع حالتين أخريين لذلك يجب الحرص عند تشخيصه لاختلاف طرق العلاج، وهما تدلي الفغر وضعف جدار البطن المحيط بالفغر دون وجود فتق حقيقي . يلجأ جراح القولون والمستقيم الى الفحص الاكلينيكي والتصوير الطبقي من اجل التحقق من وجود الفتق وتصميم العلاج المناسب له.</p>\n<p>هناك ثلاث طرق لأصلاح فتق المفاغرة مع نسب متفاوتة في رجوع الفتق ونجاح العمليه. بعض الجراحيين يعمد الى اصلاح الفتق بالطرق التقليدية عن طريق ترميم الأنسجة المحيطة به مما يسبب رجوعه بنسب تتراوح بين 45-100% وهذه الطريقة لا تنصح بها أكثر الجمعيات الجراحية.</p>\n<p>من الطرق أيضا هو نقل المفاغرة لجهة أخرى من البطن، وهذه الطريقة لا تمنع بالضرورة حدوث الفتق والذي يصل الى 70%. وأخيرا اصلاح الفتق عن طريق وضع الشبكات الجراحية وهي أفضل الطرق للوصول الى نسبه رجوع تتراوح بين 0-30%</p>\n<p>ظهر مؤخرا قرابة عشرون دراسة عشوائية (Randomized clinical trials) منها ما تم نشرة والأخر في طريقة للنشر. تناولت هذه الدراسات استخدام الشبكات الصناعية في مجملها من اجل منع أو تقليل نسب حدوث الفتق عند أجراء عملية الفغر. وكانت أول عملية من هذا النوع قد أجريت في سنة 1979 ونشرت في سنة 1986 بعد نجاحها على 43 مريض. (1)</p>\n<p>في دراسة منهجية من جامعة ليدز بالمملكة المتحدة (2) والتي نشرت في سنة 2017، تناولت مراجعة سبع دراسات عشوائية شملت 432 مريض. برغم وجود بعض الملاحظات على مدى عشوائية الدراسات الا انها تمثل أفضل الممارسة الطبية المبنية على البراهين والتي أجريت في معظمها على فغر القولون باستخدام الشبكات الصناعية عوضا عن البيولوجية والتي تعتبر ذات كلفة عالية وفعالية اقل في منع فتق المفاغرة.</p>\n<p>لخصت هذه الدراسة المنهجية ان استخدام الشبكات الصناعية عند تصميم المفاغرة قد يقلل من نسبة حدوث الفتق الى 10% مقارنة ب 32% عند عدم وضعة. ولم تتأثر المجموعة التي استخدمت الشبكة الصناعية بشكل سلبي خصوصا في نسبة حدوث الالتهاب وهو ما يؤرق مضجع الجراح. ولكن تجدر الأشارة هنا الى أن المجموعة التي استخدمت الشبكة الصناعية؛ قد خضعت لاحقا خلال فترة المتابعة الى عملية أخرى بنسبه 8%، مما يستدعي الحاجة الى دراسات أعمق وإجابات أكثر دقة بما يتعلق بنتائج وضع الشبكة عن تصميم فغر القولون. يوجد حاليا دراسات لازالت مستمرة وتشمل عدد كبير من المشاركين يصل الى 1600 مريض</p>\n<p>أشارت توصيات الجمعية الأوروبية للفتق (European Hernia Society) التي صدرت سنة 2019 الى ضرورة وضع الشبكة الصناعية الغير قابله للامتصاص عند تصميم فغر القولون الدائم (end-colostomy) وليس فغر الامعاء الدقيقة أو اللفائفي (end-ileostomy) مع تفضيل عدم استخدام الشبكات التي تحتوي على ثقب في منتصفها (Keyhole Mesh) او الشبكات البيولوجية أو الشبكات القابلة للامتصاص.</p>\n<p>في الختام، فتق المفاغرة هو احدى المضاعفات التي تسبب تدني جودة الحياة لدى المريض ومن الضروري توعية المريض ومؤسسات التأمين الصحي الى أهمية وضع الشبكة عند تصميم الفغر والذي تعتبر نتائجه على المدى الطويل أقل كلفه بكثير من ثمن الشبكة الصناعية.</p>\n<p>المراجع</p>\n<ol>\n<li>Bayer I, Kyzer S, Chaimoff C. A new approach to primary strengthening of colostomy with Marlex mesh to prevent paracolostomy hernia. Surg Gynecol Obstet. 1986 Dec;163(6):579-80. PMID: 3787436.</li>\n<li>Chapman SJ, Wood B, Drake TM, Young N, Jayne DG. Systematic Review and Meta-analysis of Prophylactic Mesh During Primary Stoma Formation to Prevent Parastomal Hernia. Dis Colon Rectum. 2017 Jan;60(1):107-115. doi: 10.1097/DCR.0000000000000670. PMID: 27926564.</li>\n</ol>\n<p>د.عبدالرحمن العتيبي</p>\n<p>استشاري جراحة أورام القولون والمستقيم، جراحة المناظير والروبوت</p>\n<p>أستاذ مشارك – جامعة جدة</p>",
+    "en": "<p>A systematic review and meta-analysis of the use of synthetic mesh to prevent parastomal hernia</p>\n<p>One of the factors that leads to a hernia is when the surgeon has to make an opening in the abdominal wall and divert the flow of stool through a stoma, to allow healing in cases such as removal of rectal tumours, or sometimes perforated colonic diverticula, among other reasons.</p>\n<p>The risk of a parastomal hernia is 30%, rising to 50% after the first year following the operation. Although time is an important factor in the development of a parastomal hernia, other related factors play a part, such as the type of stoma, whether it is temporary or permanent, making the stoma opening too wide when the surgeon creates it, the patient’s weight and age, raised abdominal pressure and other factors.</p>\n<p>The patient does not only suffer from a noticeable bulge in the abdominal wall; a parastomal hernia also causes other problems, including leakage from the stoma bag, which becomes hard to keep in place, skin rashes, and bowel obstruction that may progress to gangrene.</p>\n<p>The medical literature uses several classifications for parastomal hernia. The most widely accepted is the Moreno-Matias classification, published in 2009:</p>\n<ul>\n<li><strong>Grade 0:</strong> no hernia, normal</li>\n<li><strong>Grade 1:</strong> parastomal hernia containing the bowel that forms the stoma</li>\n<li><strong>Grade 2:</strong> parastomal hernia containing the omentum</li>\n<li><strong>Grade 3:</strong> parastomal hernia containing other bowel that is not part of the stoma</li>\n</ul>\n<p>A parastomal hernia resembles two other conditions, so care must be taken when diagnosing it, as the treatment differs: stoma prolapse, and weakness of the abdominal wall around the stoma without a true hernia. The colorectal surgeon relies on clinical examination and CT scanning to confirm the hernia and plan the appropriate treatment.</p>\n<p>There are three ways to repair a parastomal hernia, with varying rates of recurrence and success. Some surgeons repair the hernia in the traditional way, by reconstructing the surrounding tissues, which leads to recurrence rates of 45–100%; this method is not recommended by most surgical societies.</p>\n<p>Another method is to move the stoma to another side of the abdomen, but this does not necessarily prevent a hernia, which occurs in up to 70% of cases. Finally, there is repair of the hernia with a surgical mesh, which is the best method, with recurrence rates of 0–30%.</p>\n<p>Recently, around twenty randomised clinical trials have appeared, some already published and others on their way to publication. These studies looked at the use of synthetic mesh overall to prevent or reduce the rate of hernia when a stoma is created. The first operation of this kind was performed in 1979 and published in 1986, after it succeeded in 43 patients. (1)</p>\n<p>A systematic review from the University of Leeds in the United Kingdom (2), published in 2017, reviewed seven randomised trials including 432 patients. Despite some reservations about how well the studies were randomised, they represent the best evidence-based medical practice. Most of them were carried out on colostomies using synthetic meshes rather than biological ones, which are costly and less effective in preventing parastomal hernia.</p>\n<p>The systematic review concluded that using a synthetic mesh when creating the stoma may reduce the hernia rate to 10%, compared with 32% without it. The group that received the synthetic mesh was not adversely affected, particularly in terms of infection, which is what worries surgeons most. However, it should be noted that 8% of the group that received the synthetic mesh later underwent another operation during the follow-up period, which calls for deeper studies and more precise answers about the outcomes of placing a mesh when creating a colostomy. Studies are currently ongoing, with large numbers of participants of up to 1,600 patients.</p>\n<p>The 2019 recommendations of the European Hernia Society advised placing a non-absorbable synthetic mesh when creating a permanent end colostomy, but not an end ileostomy, and preferred not to use meshes with a hole in the middle (keyhole mesh), biological meshes or absorbable meshes.</p>\n<p>In conclusion, parastomal hernia is a complication that lowers the patient’s quality of life. It is essential to make patients and health insurers aware of the importance of placing a mesh when creating a stoma, as its long-term results cost far less than the price of the synthetic mesh.</p>\n<p>References</p>\n<ol>\n<li>Bayer I, Kyzer S, Chaimoff C. A new approach to primary strengthening of colostomy with Marlex mesh to prevent paracolostomy hernia. Surg Gynecol Obstet. 1986 Dec;163(6):579-80. PMID: 3787436.</li>\n<li>Chapman SJ, Wood B, Drake TM, Young N, Jayne DG. Systematic Review and Meta-analysis of Prophylactic Mesh During Primary Stoma Formation to Prevent Parastomal Hernia. Dis Colon Rectum. 2017 Jan;60(1):107-115. doi: 10.1097/DCR.0000000000000670. PMID: 27926564.</li>\n</ol>\n<p>Dr. Abdulrahman Al-Otaibi</p>\n<p>Consultant in Colorectal Cancer Surgery, Laparoscopic and Robotic Surgery</p>\n<p>Associate Professor, University of Jeddah</p>"
+   },
+   "featured_image": null,
+   "published_at": "2022-08-21 17:36:52",
+   "show_in_topics": true,
+   "show_on_home": true,
+   "home_sort": 3
+  },
+  {
+   "wp_id": 723,
+   "wp_author": 7,
+   "slug": "gastroesophageal-reflux",
+   "title": {
+    "ar": "سوار المريء (اللينكس) والارتجاع المعدي للمريء",
+    "en": "The LINX Esophageal Ring and Gastroesophageal Reflux"
+   },
+   "author_name": {
+    "ar": "د. أشرف عبدالرحمن مغربي",
+    "en": "Dr. Ashraf Abdulrahman Maghrabi"
+   },
+   "member": "dr-ashraf-maghrby",
+   "content": {
+    "ar": "<img alt=\"\" src=\"/assets/media/2023/05/WhatsApp-Image-2023-05-16-at-13.50.48.jpeg\"/>\n<img alt=\"\" src=\"/assets/media/2023/05/WhatsApp-Image-2023-05-16-at-13.50.49.jpeg\"/>\n<p>يعد الارتجاع او الارتداد المعدي للمريء من اكثر الامراض شيوعا في العالم، حيث أظهرت بعض الدراسات الحديثة أن نسبته قاربت ثلث سكان امريكا الشمالية. وينتج من أسباب مختلفة اهمها ضعف انقباضات عضلات أسفل المريء او فوهة المعدة ووجود فتق في الحجاب الحاجز مما يؤثر على اداء عضلات المريء وكذلك اسباب اخرى منها طبيعة ونمط المريض الغذائية وبعض المسكنات والكورتيزون.<br/>تعددت طرق العلاج والسيطرة على داء الارتجاع المعدي للمريء والاحساس بالحموضة بداية من العلاج التحفظي بالابتعاد عن مسببات الارتجاع مثل الكافيين والحلويات والوجبات ذات السعرات الحرارية المرتفعة والامتناع عن النوم او الاستلقاء مباشرة بعد الطعام ونقص الوزن وممارسة الرياضة والابتعاد عن التدخين، ومرورا باستخدام ادوية مثبطات الحمض المعدي، ونهاية في التدخلات الجراحية سواءً بعمليات المناظير عن طريق الفم او مناظير البطن واصلاح فتق الحجاب الحاجز وتدعيم عضلات أسفل المريء بأنسجة المعدة او بوضع سوار المريء (اللينكس)<br/>اللينكس او سوار المريء الممغنط هو اداة مستخدمة لعلاج ضعف عضلات أسفل المريء وعلاج الارتجاع المعدي للمريء منذ عام ٢٠١٢م. وهو عبارة عن حبيبات مغناطيسية مغطاة بمادة التيتانيوم الخاملة ومتصله بحلقة وتعمل ديناميكيا مع تقلصات المريء الطبيعية وبذلك تسمح بمرور الطعام من المريء الى المعدة وتمنع حدوث الارتجاع. يحتاج المريض تقييم طبي يشمل التراخي المرضي والفحص الاكلينيكي وكذلك بعد الفحوصات مثل منظار المعدة واختبار جهد المريء للتأكد من قدرة المريء على احداث التقلصات الطبيعة قبل وضع اللينكس.<br/>أثبتت كثير من الدراسات الحديثة فعالية استخدام تقنية سوار المريء او اللينكس لعلاج الارتجاع سواءً لمرضى الارتجاع او مرضى السمنة بعد عمليات التكميم وتحويل المسار. يتم عمل العملية الجراحية بمنظار البطن المتطور ذات الفتحات الصغيرة او بتقنية جراحات الروبوت الالي بعمليه تحت التخدير العام لفترة ٣٠-٦٠ دقيقة. من بعض مضاعفات العملية النادرة هو حدوث صعوبة في البلع مستمره لفترة شهر او اكثر مما يستدعي توسيع اللينكس بمنظار المعدة وكذلك بعض الالام وعودة اعراض الارتجاع بنسب بسيطة في بعض الحالات النادرة. ويتوجب على المريض بعد عملية لينكس المتابعة المستمرة مع الطبيب المعالج والالتزام بالادوية والنصايح الغذائية وكذلك الحرص عند عمل اي اختبار رنين مغناطيسي في المستقبل في جهاز ذو قوة اقل من ١.٥ تسلا لتلافي تلف الحبيبات المغناطيسية في سوار المريء.</p>\n<p>د. أشرف عبدالرحمن مغربي<br/>استشاري جراحات الصدر ومناظير الجهاز الهضمي العلوي المتقدمة والسمنه</p>",
+    "en": "<img alt=\"\" src=\"/assets/media/2023/05/WhatsApp-Image-2023-05-16-at-13.50.48.jpeg\"/>\n<img alt=\"\" src=\"/assets/media/2023/05/WhatsApp-Image-2023-05-16-at-13.50.49.jpeg\"/>\n<p>Gastroesophageal reflux is one of the most common diseases in the world; some recent studies have shown that it affects nearly a third of the population of North America. It has various causes, the most important being weak contractions of the muscles of the lower oesophagus or the opening of the stomach, and a hiatal hernia that affects how the oesophageal muscles work. Other causes include the patient’s eating habits and lifestyle, and some painkillers and cortisone.<br/>There are many ways to treat and control gastroesophageal reflux disease and heartburn. They start with conservative treatment: avoiding triggers of reflux such as caffeine, sweets and high-calorie meals, not sleeping or lying down straight after eating, losing weight, exercising and avoiding smoking. Next comes the use of acid-suppressing medicines, and finally surgical intervention, whether endoscopic procedures through the mouth or laparoscopic surgery to repair the hiatal hernia and reinforce the lower oesophageal muscles with stomach tissue or by placing an oesophageal ring (LINX).<br/>LINX, or the magnetic oesophageal ring, is a device that has been used since 2012 to treat weakness of the lower oesophageal muscles and gastroesophageal reflux. It consists of magnetic beads covered with inert titanium and joined in a ring. It works dynamically with the natural contractions of the oesophagus, allowing food to pass from the oesophagus to the stomach while preventing reflux. Before LINX is placed, the patient needs a medical assessment that includes the medical history and clinical examination, as well as some tests such as a gastroscopy and oesophageal manometry to make sure the oesophagus can produce normal contractions.<br/>Many recent studies have proven the effectiveness of the oesophageal ring, or LINX, in treating reflux, both in reflux patients and in patients with obesity after sleeve gastrectomy and gastric bypass. The operation is performed with advanced keyhole laparoscopy or with robotic surgery, under general anaesthesia, and takes 30–60 minutes. Some rare complications of the operation include difficulty swallowing that lasts a month or more, which may require the LINX to be dilated with a gastroscope, as well as some pain and, in a small proportion of rare cases, the return of reflux symptoms. After a LINX operation, the patient must keep up regular follow-up with the treating doctor and stick to the medicines and dietary advice. Care must also be taken with any future MRI scan, which should be done in a machine of less than 1.5 tesla to avoid damaging the magnetic beads of the ring.</p>\n<p>Dr. Ashraf Abdulrahman Maghrabi<br/>Consultant in Thoracic Surgery, Advanced Upper Gastrointestinal Endoscopy and Bariatric Surgery</p>"
+   },
+   "featured_image": null,
+   "published_at": "2023-05-16 12:00:45",
+   "show_in_topics": true,
+   "show_on_home": false,
+   "home_sort": 0
+  },
+  {
+   "wp_id": 840,
+   "wp_author": 1,
+   "slug": "inguinal-hernia-repair",
+   "title": {
+    "ar": "إصلاح الفتق الإربي",
+    "en": "Inguinal Hernia Repair"
+   },
+   "author_name": {
+    "ar": "د. طارق جابر",
+    "en": "Dr. Tariq Jaber"
+   },
+   "member": "president",
+   "content": {
+    "ar": "<img alt=\"\" src=\"/assets/media/2023/06/WhatsApp-Image-2023-02-17-at-08.35.18.jpeg\"/>\n<p>بدايةً كنا قد أشرنا في المقال السابق الى ان هذا النوع من الفتوق شائع جداً و ان من كل مئة شخص يوجد إنسان او اثنان يعانون من وجود فتق إربي و ان كان ثلثهم لا يشكون من اي أعراض الى الأن . و لكن بما الغالبية العظمى ممن لديهم فتق أربي تعاني من أعراض كالألم و الثقل و صعوبة القيام ببعض الأنشطة او من مجرد المنظر غير المقبول و بما ان غالبية من لا يعانون من أعراض الفتق الأن سوف تظهر عليها الأعراض مستقبلاً فان علاج الفتق ضرورة و إهماله إنما يطيل من أمد المعاناة و يزيد من احتمال حدوث المضاعفات كانحباس الفتق و الحاجة الى عملية طارئة قد تشمل إستئصال لجزء من الأمعاء لعلاجه.<br/>و علاج الفتق لا يكون الا بالجراحة و ليس هناك خيارات أخرى كالأدوية أو العلاج الطبيعي او غيرها و لكن قد يرى الطبيب ان يؤجل العملية او يواصل المتابعة و المراقبة اذا كان الفتق صغيرا جداً و لا يسبب اي أعراض او ان الوقت غير مناسب لإجراء جراحة<br/>فكيف تتم جراحة الفتق و ما هي أنواعها:<br/>ان جراحة الفتق الإربي من أكثر العمليات شيوعاً في العالم و يكفي ان نعلم انه سنويا يجري الأطباء حوالي عشرين مليون عملية فتق في العالم.<br/>كانت و لا زالت عمليات إصلاح الفتق الإربي تتم بالجراحة التقليدية عن طريق احداث شق جراحي في المنطقة الإربية أسفل البطن يتم من خلالة إصلاح الفتق عن طريق إرجاع محتوياته الى مكانها الصحيح و تقوية جدار البطن إما باستعمال الخيوط او وضع شبكة (رقعة) صناعية ام في حالة الأطفال الصغار فلاحاجة لاصلاح جدار البطن و لا تستخدم الرقع لان الفتق خلقي و استئصال كيس الفتق عادة هو كل ما يلزم للعلاج.<br/>في العام ١٩٧٩ تمت اول عملية إصلاح للفتق بالمنظار و تطورت كثيراً من بعد ذلك الى يومنا هذا. و الجراحة المنظارية تشمل احداث عادة ثلاث شقوق صغيرة في أسفل البطن يتم من خلالها ادخال المنظار و الأدوات اللازمة لإصلاح الفتق و وضع شبكة لترميم جدار البطن و تثبيتها عليه.<br/>من المهم ان نعرف ان الممارسة الحديثة توصي بوضع شبكة عند إصلاح الفتق الإربي بالطريقة التقليدية ما لم يكن هناك ما يمنع ذلك اما في حالة الجراحة المنظارية فالشبكة جزء أساسي من العملية و لا يمكن عملها بدونها.<br/>في حالة الفتوق البسيطة في جهة واحدة من البطن فلا يمكن القول ان احدى الطريقتين أفضل من الأخرى و لكل منهما حسناته . فالجراحة التقليدية أرخص، و لا تتطلب مهارات معينة من الجراح و يمكن عملها تحت تخدير موضعي او جزئي و هو أمر قد يُحتاج آلية في بعض الأحيان. كما انها الخيار الوحيد في علاج الفتوقات الضخمة و في حالة وجود مانع لاستخدام الرقعة الصناعية و في حالة صعوبة او استحالة الوصول عن طريق البطن بالمنظار. و عند اجراء عملية إصلاح بعد فشل عملية سابقة بالمنظار فالأفضل ان تتم هذه المرة عن طريق الجراحة التقليدية<br/>و في المقابل فالجراحة المنظارية في العادة تسبب الم اقل و هي أفضل جمالياً و هي الطريقة الموصى بها في حالة وجود فتقين في جانبي البطن و في حالة اجراء العملية للمرة الثانية بعد فشل او ارتجاع بعد عملية سابقة بالطريقة التقليدية.</p>\n<blockquote><a href=\"https://drtjteam.com/إصلاح-الفتق-الإربي/\">إصلاح الفتق الإربي</a></blockquote>",
+    "en": "<img alt=\"\" src=\"/assets/media/2023/06/WhatsApp-Image-2023-02-17-at-08.35.18.jpeg\"/>\n<p>To begin with, we mentioned in the previous article that this type of hernia is very common: out of every hundred people, one or two have an inguinal hernia, although a third of them have no symptoms so far. But since the vast majority of people with an inguinal hernia suffer from symptoms such as pain, heaviness, difficulty doing certain activities, or simply an unacceptable appearance, and since most of those who have no symptoms now will develop them in the future, treating the hernia is a necessity. Neglecting it only prolongs the suffering and increases the risk of complications, such as incarceration of the hernia and the need for emergency surgery that may include removing part of the bowel.<br/>A hernia can only be treated with surgery; there are no other options such as medication, physiotherapy or anything else. However, the doctor may decide to postpone the operation or continue follow-up and monitoring if the hernia is very small and causes no symptoms, or if the time is not right for surgery.<br/>So how is hernia surgery done, and what types are there?<br/>Inguinal hernia surgery is one of the most common operations in the world; it is enough to know that doctors perform about twenty million hernia operations worldwide every year.<br/>Inguinal hernia repairs were, and still are, performed with traditional open surgery, through an incision in the groin in the lower abdomen. Through it the hernia is repaired by returning its contents to their proper place and strengthening the abdominal wall, either with sutures or by placing a synthetic mesh (patch). In young children, there is no need to repair the abdominal wall and no patches are used, because the hernia is congenital; removing the hernia sac is usually all the treatment needed.<br/>The first laparoscopic hernia repair was performed in 1979, and it has developed a great deal since then up to the present day. Laparoscopic surgery usually involves three small incisions in the lower abdomen, through which the laparoscope and the instruments needed to repair the hernia are inserted, and a mesh is placed and fixed to reconstruct the abdominal wall.<br/>It is important to know that modern practice recommends placing a mesh when repairing an inguinal hernia with the traditional method unless there is a reason not to. In laparoscopic surgery, the mesh is an essential part of the operation, and it cannot be done without it.<br/>For simple hernias on one side of the abdomen, neither method can be said to be better than the other, and each has its advantages. Traditional surgery is cheaper, does not require particular skills from the surgeon, and can be done under local or regional anaesthesia, which is sometimes necessary. It is also the only option for treating very large hernias, when there is a reason not to use a synthetic patch, and when it is difficult or impossible to reach the hernia laparoscopically through the abdomen. And when a repair is done after a previous laparoscopic operation has failed, it is better to do it this time with traditional surgery.<br/>Laparoscopic surgery, on the other hand, usually causes less pain and gives a better cosmetic result. It is the recommended method when there are hernias on both sides of the abdomen, and when the operation is being done a second time after failure or recurrence following a previous traditional operation.</p>\n<blockquote><a href=\"https://drtjteam.com/إصلاح-الفتق-الإربي/\">Inguinal hernia repair</a></blockquote>"
+   },
+   "featured_image": null,
+   "published_at": "2023-06-07 16:22:26",
+   "show_in_topics": true,
+   "show_on_home": false,
+   "home_sort": 0
+  },
+  {
+   "wp_id": 904,
+   "wp_author": 1,
+   "slug": "hiatal-hiatal-hernia",
+   "title": {
+    "ar": "الفتق الفرجة الحجابية",
+    "en": "Hiatal Hernia"
+   },
+   "author_name": {
+    "ar": "د. طارق جابر",
+    "en": "Dr. Tariq Jaber"
+   },
+   "member": "president",
+   "content": {
+    "ar": "<img alt=\"\" src=\"/assets/media/2023/07/image.png\"/>",
+    "en": "<img alt=\"\" src=\"/assets/media/2023/07/image.png\"/>"
+   },
+   "featured_image": null,
+   "published_at": "2023-07-03 12:10:43",
+   "show_in_topics": true,
+   "show_on_home": false,
+   "home_sort": 0
+  },
+  {
+   "wp_id": 996,
+   "wp_author": 10,
+   "slug": "muscular-separation-of-the-abdomen",
+   "title": {
+    "ar": "الانفصال العضلي للبطن",
+    "en": "Abdominal Muscle Separation (Diastasis Recti)"
+   },
+   "author_name": {
+    "ar": "د.ريفان اليامي",
+    "en": "Dr. Rifan Al-Yami"
+   },
+   "member": "dr-rifan",
+   "content": {
+    "ar": "<p>ما هو الانفصال العضلي للبطن؟</p>\n<p>الانفصال العضلي هو انفصال عضلات البطن المستقيمة أثناء الحمل وبعد الولادة ، الانفصال قد يكون جزئي او كامل.<br/>تمتد عضلات البطن المستقيمة “عضلات البطن الستة” عموديًا على طول الجزء الأمامي من البطن، وهي مقسمة إلى الجانبين الأيسر والأيمن بواسطة شريط من الأنسجة يسمى الخط الأبيض الذي يمتد في المنتصف.<br/>عندما يتوسع الرحم ويكبر الجنين أثناء الحمل، تتمدد عضلات البطن ويصبح الخط الأبيض رقيقًا ويتفكك و يصبح هذا الشريط من الأنسجة أوسع.<br/>بمجرد ولادة طفلك، يمكن أن يتعافى الخط او الشريط الأبيض ويعود معًا.<br/>الشريط او الخط الابيض يعتبر مرن للغاية ويعود لوضعه الطبيعي (مثل الشريط المطاطي)بعد الولادة .<br/>عندما تفقد الأنسجة مرونتها بسبب تمددها أكثر من اللازم، فإن الفجوة في عضلات البطن لن تعود بالقدر الذي ينبغي لتعود بوضعها الطبيعي وبالتالي يحدث الانفصال العضلي للبطن.</p>\n<p>ما مدى شيوع الانفصال العضلي للبطن؟</p>\n<p>يعد الانفصال العضلي شائعًا للغاية عند النساء الحوامل وأثناء فترة ما بعد الولادة. يؤثر على 60% من النساء . في العادة يعود الانفصال العضلي من تلقاء نفسه في غضون ثمانية أسابيع من الولادة. ما يقارب 40٪ من أولئك الذين يعانون من الانفصال العضلي يستمر معهم اكثر من ستة أشهر بعد الولادة.</p>\n<p>ما هي أعراض الانفصال العضلي للبطن؟</p>\n<ul>\n<li>انتفاخ واضح يبرز أعلى أو أسفل السرة مباشرة.</li>\n<li>الشعور بالنعومة أو الهلام حول سرة البطن.</li>\n<li>ظهور انتفاخ مثل القبة عندما تنقبض عضلات البطن.</li>\n<li>صعوبة في رفع الأشياء أو المشي أو أداء المهام اليومية.</li>\n<li>آلام في الحوض أو الورك.</li>\n<li>ألم أسفل الظهر.</li>\n<li>سلس البول عند العطس أو السعال.</li>\n<li>الإمساك.</li>\n<li>الشعور بالضعف في منطقة البطن.</li>\n</ul>\n<p>ما هي العوامل المسببه الانفصال العضلي للبطن؟</p>\n<ul>\n<li>وجود حالات حمل متعددة (خاصة المتتالية).</li>\n<li>العمر يكون أكثر من 35 سنة.</li>\n<li>حمل التوائم</li>\n<li>إنجاب طفل ثقيل أو كبير الحجم.</li>\n<li>الولادة المهبلية</li>\n</ul>\n<p>كيف يتم تشخيص الانفصال العضلي للبطن؟</p>\n<p>سيقوم مقدم الرعاية الصحية الخاص بك بتقييم ما إذا كان الانفصال العضلي موجودًا ومكانه ومدى خطورته.<br/>سيستخدم مقدم الرعاية الطبية أصابعه ليشعر بمنطقة البطن بحثًا عن الفجوات وقوة العضلات.<br/>قد يحتاج عمل الاشعة الصوتية او الاشعة المقطعية.<br/>يتم إجراء هذا الاختبار عادةً في موعدك بعد الولادة قبل السماح لك بممارسة التمارين الرياضية او عند وجود اعراض</p>\n<p>تعتبر فجوة البطن التي يزيد عرضها عن 2 سم تعرف بالانفصال العضلي.<br/>يتم أيضًا قياس الانفصال العضلي بعرض الأصابع، على سبيل المثال، تباعد إصبعين أو ثلاثة أصابع.</p>\n<p>هل يمكنك إصلاح الانفصال العضلي للبطن بدون جراحة؟</p>\n<p>نعم، من الممكن علاج الانفصال العضلي بدون جراحة. نادرًا ما يتم إجراء عملية جراحية لإصلاح الانفصال العضلي. سيوصي مقدم الرعاية الصحية بالعلاج الطبيعي أو التمارين المنزلية للمساعدة في شفاء الانفصال العضلي قبل الأساليب الجراحية.</p>\n<p>يتم إجراء الجراحة بالمنظار الجراحي او الفتح في حالات الفتق او البعج المصاحب للانفصال العضلي (عندما يندفع أحد الأعضاء عبر الخط او الشريط الأبيض) أو إذا كانت المريضة ترغب في إجراء عملية جراحية للانفصال العضلي لأسباب تجميلية</p>\n<p>كيف يتم الوقاية من الانفصال العضلي للبطن؟</p>\n<ul>\n<li>المحافظة على الوزن الصحي أثناء الحمل: ممارسة الرياضة وتناول الأطعمة الصحية للحفاظ على زيادة الوزن ضمن النطاق الصحي.</li>\n<li>الوضعية الصحيحة اثناء الوقوف والتنفس العميق: قفي بشكل مستقيم مع إبقاء كتفيك إلى الخلف. خذي نفس زعميق تسمح لأضلاعك بالتوسع وليس فقط بطنك.</li>\n<li>التمارين الأساسية الآمنة: تجنبي التمارين مثل تمارين البطن التي تضغط على عضلات البطن بعد 12 أسبوعًا من الحمل وبعد الولادة.</li>\n<li>عدم حمل الاوزان الثقيلة اثناء الحمل والاسابيع الاولى بعد الولادة.</li>\n</ul>\n<p>د.ريفان اليامي</p>\n<img alt=\"جراحة الفتق في جدة \" src=\"/assets/media/2023/09/WhatsApp-Image-2023-09-22-at-22.23.35.jpg\"/>",
+    "en": "<p>What is abdominal muscle separation?</p>\n<p>Abdominal muscle separation (diastasis recti) is the separation of the rectus abdominis muscles during pregnancy and after childbirth. The separation may be partial or complete.<br/>The rectus abdominis muscles, the “six-pack muscles”, run vertically along the front of the abdomen. They are divided into left and right sides by a band of tissue called the linea alba, which runs down the middle.<br/>As the uterus expands and the baby grows during pregnancy, the abdominal muscles stretch, and the linea alba becomes thin and loosens, so this band of tissue becomes wider.<br/>Once your baby is born, the linea alba can heal and come back together.<br/>The linea alba is very elastic and returns to its normal position (like a rubber band) after childbirth.<br/>When the tissue loses its elasticity because it has been stretched too much, the gap in the abdominal muscles does not close as much as it should to return to normal, and abdominal muscle separation occurs.</p>\n<p>How common is abdominal muscle separation?</p>\n<p>Muscle separation is very common in pregnant women and during the postpartum period, affecting 60% of women. Usually it resolves on its own within eight weeks of delivery. In about 40% of those affected, it persists for more than six months after childbirth.</p>\n<p>What are the symptoms of abdominal muscle separation?</p>\n<ul>\n<li>A visible bulge directly above or below the navel.</li>\n<li>A soft or jelly-like feeling around the belly button.</li>\n<li>A dome-shaped bulge when the abdominal muscles contract.</li>\n<li>Difficulty lifting things, walking or doing everyday tasks.</li>\n<li>Pelvic or hip pain.</li>\n<li>Lower back pain.</li>\n<li>Leaking urine when sneezing or coughing.</li>\n<li>Constipation.</li>\n<li>A feeling of weakness in the abdomen.</li>\n</ul>\n<p>What are the risk factors for abdominal muscle separation?</p>\n<ul>\n<li>Multiple pregnancies (especially close together).</li>\n<li>Being over 35 years old.</li>\n<li>Carrying twins.</li>\n<li>Giving birth to a heavy or large baby.</li>\n<li>Vaginal delivery.</li>\n</ul>\n<p>How is abdominal muscle separation diagnosed?</p>\n<p>Your healthcare provider will assess whether muscle separation is present, where it is and how severe it is.<br/>The provider will use their fingers to feel the abdomen for gaps and check the strength of the muscles.<br/>An ultrasound or CT scan may be needed.<br/>This test is usually done at your postnatal appointment before you are cleared to exercise, or when there are symptoms.</p>\n<p>A gap in the abdomen wider than 2 cm is defined as muscle separation.<br/>Muscle separation is also measured in finger widths, for example a gap of two or three fingers.</p>\n<p>Can abdominal muscle separation be fixed without surgery?</p>\n<p>Yes, muscle separation can be treated without surgery. Surgery to repair it is rarely performed. Your healthcare provider will recommend physiotherapy or home exercises to help the separation heal before considering surgical options.</p>\n<p>Surgery, either laparoscopic or open, is performed when there is a hernia (rupture) associated with the muscle separation (when an organ pushes through the linea alba), or if the patient wishes to have surgery for the muscle separation for cosmetic reasons.</p>\n<p>How can abdominal muscle separation be prevented?</p>\n<ul>\n<li>Keep a healthy weight during pregnancy: exercise and eat healthy foods to keep weight gain within a healthy range.</li>\n<li>Good posture when standing and deep breathing: stand up straight with your shoulders back. Take deep breaths that let your ribs expand, not just your belly.</li>\n<li>Safe core exercises: avoid exercises such as sit-ups that strain the abdominal muscles after 12 weeks of pregnancy and after childbirth.</li>\n<li>Avoid lifting heavy weights during pregnancy and in the first weeks after childbirth.</li>\n</ul>\n<p>Dr. Rifan Al-Yami</p>\n<img alt=\"Hernia surgery in Jeddah\" src=\"/assets/media/2023/09/WhatsApp-Image-2023-09-22-at-22.23.35.jpg\"/>"
+   },
+   "featured_image": "assets/media/2023/09/WhatsApp-Image-2023-09-22-at-22.23.35.jpg",
+   "published_at": "2023-09-25 14:22:48",
+   "show_in_topics": true,
+   "show_on_home": false,
+   "home_sort": 0
+  },
+  {
+   "wp_id": 964,
+   "wp_author": 1,
+   "slug": "علاج-الفتق",
+   "title": {
+    "ar": "علاج الفتق",
+    "en": "Hernia Treatment"
+   },
+   "author_name": null,
+   "member": null,
+   "content": {
+    "ar": "<p><strong>كيف اعرف إذا ما كان ابني مصابً <a href=\"https://jeddahhernia-club.blogspot.com/2023/08/blog-post_52.html\">بالفتق</a>؟ </strong></p>\n<p>دائما ما ننصح الوالدين في ” نادي جدة لجراحة الفتق” بملاحظة اي تغيرات ولو طفيفة تظهرعلى الطفل الرضيع… إذاً </p>\n<p><strong>” كيف أعرف ما إذا كان طفلى مصاباً بالفتق ام لا “</strong></p>\n<p>لأن ظهورالفتق لدي الاطفال قد لا يلاحظ بشكل مباشر إلا من خلال الملاحظة المباشرة </p>\n<p>فإصابة الاطفال بالفتق او ما يسمي بـ<strong>الفتق الإربي</strong> تظهراعراضه على شكل إنتفاخ في المنطقة الإربية التي تقع اسفل البطن، أى انه يظهر احياناً واحياناً آخرى لا يظهر، في أغلب الاوقات لا يظهر غالباً غلا عند الكحة او الركض او البكاء </p>\n<p><strong>“أعراض الفتق الإربي لدى الأطفال”</strong></p>\n<p> الفتق الإربي او تمزق جدار المعدة لدى الاطفال يصاب به الاولاد والبنات، ولكن عادةً ما يصاب به الاولاد ويلاحظ عند نغيير حفاظ الطفل ويختفي مع هدوء الطفل ومع الاطفال الاكبر سناً قد يلاحظون تواجد الفتق الإربي بأنفسهم و يخبرونكم عن وجوده، في الحلات المتآخرة يظهر الفتق في شكل إحمرار وانتفاخ قد يصل الي مكان الخصية </p>\n<p><strong>“أسباب <a href=\"/inguinal-hernia-in-children/\">الفتق الإربي لدى الأطفال</a>“</strong></p>\n<p>تختلف اسباب إصابة بالفتق الإربي عند الاطفال عن الإصابة به من الكبار، حيث انه يظهر في شكل عيب خلقي يتمثل في بقاء القناة الإربية مفتوحة فتسمح بمرور الأمعاء و لدي البنات قد تسمح بمرور المبايض فتظهر في شكل إنتفاخ (فتق إربي)</p>\n<p><strong>“العلاج “</strong></p>\n<p>يتمثل علاج الفتق الإربي او جراحات جدار المعدة لدى الاطفال في جراحة اليوم الواحد <strong>(خياطة الفتق) </strong>تحت التخدير العام</p>\n<p>مع ملاحظة أن الجرح لا يحتاج لأي عناية خاصة حيث ان <strong>الخيوط المستخدمة ذاتية التحلل </strong></p>\n<p>وتتراوح <strong>مدة النقاهة من عملية الفتق لدى الاطفال بين ثلاثة ايام الى اسبوعين</strong> مع استخدام مسكن بسيط مثل الفيفادول </p>\n<p><strong>يستثنى</strong> بعض الاطفال المصابين ببعض الامراض مثل : –</p>\n<p>(<strong>الاطفال الخدج – مرض الربو</strong>) بسبب احتياجهم للملاحظة لمدة 24 ساعة بعد القيام بالعملية </p>\n<p>من الضروري الإنتباه إلا ان علاج مشكلة الفتق الإربي هو من المشاكل الشائعة البسيطة لدى الاطفال طالما تمت في الوقت المناسب قبل ان تظهر المضاعفات مثل: – إنسداد الفتق</p>",
+    "en": "<p><strong>How do I know if my child has a <a href=\"https://jeddahhernia-club.blogspot.com/2023/08/blog-post_52.html\">hernia</a>? </strong></p>\n<p>At the Jeddah Hernia Club we always advise parents to watch for any changes, however slight, that appear in their baby… So, </p>\n<p><strong>“How do I know whether my child has a hernia or not?”</strong></p>\n<p>Because a hernia in children may not be obvious and is often only noticed through close observation. </p>\n<p>In children, a hernia, known as an <strong>inguinal hernia</strong>, shows up as a swelling in the groin, in the lower abdomen. It appears at times and disappears at others, and most of the time it only shows when the child coughs, runs or cries. </p>\n<p><strong>“Symptoms of inguinal hernia in children”</strong></p>\n<p> Inguinal hernia, a weakness in the abdominal wall, affects both boys and girls, but it is more common in boys. It is noticed when changing the baby’s nappy and disappears when the baby calms down. Older children may notice the inguinal hernia themselves and tell you about it. In late cases, the hernia appears as redness and swelling that may reach the testicle. </p>\n<p><strong>“Causes of <a href=\"/en/inguinal-hernia-in-children/\">inguinal hernia in children</a>”</strong></p>\n<p>The causes of inguinal hernia in children differ from those in adults. In children it is a congenital defect: the inguinal canal stays open, allowing the intestine to pass through, and in girls it may allow the ovaries to pass, which shows up as a swelling (an inguinal hernia).</p>\n<p><strong>“Treatment”</strong></p>\n<p>Inguinal hernia in children is treated with day surgery <strong>(hernia repair) </strong>under general anaesthesia.</p>\n<p>The wound needs no special care, as <strong>the stitches used dissolve on their own</strong>.</p>\n<p><strong>Recovery after hernia surgery in children takes between three days and two weeks</strong>, with a simple painkiller such as paracetamol. </p>\n<p><strong>The exceptions</strong> are children with certain conditions, such as:</p>\n<p>(<strong>premature babies and children with asthma</strong>), because they need to be observed for 24 hours after the operation. </p>\n<p>It is important to remember that inguinal hernia is a common and simple problem in children, as long as it is treated at the right time, before complications appear, such as an obstructed hernia.</p>"
+   },
+   "featured_image": null,
+   "published_at": "2023-08-28 16:57:20",
+   "show_in_topics": false,
+   "show_on_home": false,
+   "home_sort": 0
+  },
+  {
+   "wp_id": 960,
+   "wp_author": 1,
+   "slug": "جراحة-الفتق",
+   "title": {
+    "ar": "جراحة الفتق",
+    "en": "Hernia Surgery"
+   },
+   "author_name": null,
+   "member": null,
+   "content": {
+    "ar": "<p><strong>هل احتاج ” الرقعة ” في <a href=\"https://jeddahhernia-club.blogspot.com/2023/08/blog-post_29.html\">علاج الفتق</a>؟</strong></p>\n<p><strong>او</strong></p>\n<p><strong><a href=\"/\">علاج الفتق بالشبكة الجراحية </a></strong></p>\n<p>هل إستخدام الشبكة الجراحية في علاج الفتق ضروري ؟</p>\n<p> سؤال يستفسر عنه الكثيرون من مراجعونا في” نادي جدة لجراحة الفتق “</p>\n<p><strong>” ما هي الشبكة الجراحية وانواعها “</strong></p>\n<p>الشبكة الجراحية او الرقعة هي رقاقة طبية يتم وضعها و تثبيتها في اماكن الفتق مثل: –</p>\n<p>(عضلات البطن – بين العضلات – أسفل العضلات) ويتم وضعها بطريقة معينة حتى تصبح جزء من انسجة جدار المعدة وتتماسك معها بهدف استعادة قوة جدار المعدة وإعادة تقويمه لحالته االطبيعية وتستخدام في جراحة علاج جدارالبطن </p>\n<p>تختلف <strong>انواع الشبكات الجراحية</strong> حسب الحالة الطبية و طبيعة <a href=\"https://jeddahhernia-club.blogspot.com/2023/08/blog-post_82.html\">الفتق</a></p>\n<p> فالشبكات الجراحية التي تستخدم عادةً في مثل هذه الجراحات (جراحات جدار المعدة ) هي نوعان: –</p>\n<p> 1- نوع غير قابلة للذوبان ويظل في انسجة المعدة حتى يحافظ على قوة وتماسك جدارالمعدة بعد إتمام عملية الفتق </p>\n<p>2 -نوع آخرقابل للذوبان حيث انه يختفي بعد ان يقوم بمهمته أوبعد القيام بتدعيم أنسجة جدارالمعدة لإتمام عملية جراحة جدارالمعدة أوالفتق بشكل كامل</p>\n<p><strong>” اهمية استخدام الرقعة “</strong></p>\n<p>الهدف الأساسي من استخدام مثل تلك الشبكات الجراحية اثناء عملية الفتق هو القيام بتقليل نسبة الإصابة بالفتق مرة آخرى مقارنتاً بنسبة علاج عمليات علاج الفتق بالخياطة فقط و بالإضافة لذلك يعتبر إستخدام الشبكات الجراحية في عمليات جراحة جدار المعدة آمراً موصي به من الابحاث العلمية والدراسات الطبية مع وجود مشاكل اقل نسبياً مقارنتاً بغيرها </p>\n<p><strong>في النهاية يجب التنويه إلي ان استخدم الشبكات الجراحية يتم حسب توصية الطبيب المختص والحالة المرضية </strong></p>",
+    "en": "<p><strong>Do I need a “patch” in <a href=\"https://jeddahhernia-club.blogspot.com/2023/08/blog-post_29.html\">hernia treatment</a>?</strong></p>\n<p><strong>or</strong></p>\n<p><strong><a href=\"/en/\">Hernia treatment with surgical mesh </a></strong></p>\n<p>Is using a surgical mesh necessary in hernia treatment?</p>\n<p> It is a question many of our patients at the Jeddah Hernia Club ask.</p>\n<p><strong>“What is a surgical mesh, and what types are there?”</strong></p>\n<p>A surgical mesh, or patch, is a medical sheet that is placed and fixed at the site of the hernia, for example:</p>\n<p>(over the abdominal muscles, between the muscles, or under the muscles). It is placed in a particular way so that it becomes part of the tissues of the abdominal wall and bonds with them, to restore the strength of the abdominal wall and return it to its normal state. It is used in abdominal wall surgery. </p>\n<p><strong>The types of surgical mesh</strong> vary according to the medical condition and the nature of the <a href=\"https://jeddahhernia-club.blogspot.com/2023/08/blog-post_82.html\">hernia</a>.</p>\n<p> The surgical meshes usually used in these operations (abdominal wall surgery) are of two types:</p>\n<p> 1- A non-absorbable type that stays in the tissues to keep the abdominal wall strong and firm after the hernia operation. </p>\n<p>2- An absorbable type that disappears once it has done its job, after reinforcing the tissues of the abdominal wall so that the abdominal wall or hernia repair is complete.</p>\n<p><strong>“Why use a patch?”</strong></p>\n<p>The main goal of using these surgical meshes during a hernia operation is to reduce the rate of the hernia coming back, compared with hernia repairs done with sutures alone. In addition, the use of surgical mesh in abdominal wall surgery is recommended by scientific research and medical studies, with relatively fewer problems than other options. </p>\n<p><strong>Finally, it should be noted that surgical mesh is used according to the specialist doctor’s recommendation and the patient’s condition.</strong></p>"
+   },
+   "featured_image": null,
+   "published_at": "2023-08-28 16:51:12",
+   "show_in_topics": false,
+   "show_on_home": false,
+   "home_sort": 0
+  },
+  {
+   "wp_id": 953,
+   "wp_author": 1,
+   "slug": "hernia-in-jeddah",
+   "title": {
+    "ar": "ما هوالفتق الإربي؟",
+    "en": "What Is an Inguinal Hernia?"
+   },
+   "author_name": null,
+   "member": null,
+   "content": {
+    "ar": "<p>قد لا تسمع كثيراً عن مصطلح “الفتق الإربي” بالرغم من كونه واحداً من اكثر المشاكل الجراحية شيوعاً وانتشاراً في العالم </p>\n<p>و التي تمُرعلينا هنا في ” نادي جدة لجراحة الفتق ” ، في البداية يجب التفرقة بين آمرين الفتق والفتق الإربي </p>\n<p><strong>“ما هو<a href=\"/\">الفتق</a>” </strong></p>\n<p>هو حالة طبية يحدث بها خروج أو بروز لبعض الأنسجة او الأعضاء من مكانها الطبيعي بسبب حدوث ضعف او ثغرة في جدار البطن و منه نتجه لجراحة جدار المعدة </p>\n<p><strong>“ما هو <a href=\"https://jeddahhernia-club.blogspot.com/2023/08/blog-post_46.html\">الفتق الإربي</a>“</strong></p>\n<p>يرجع سبب تسميته لانه يحدث في المنطقة الإربية<strong> </strong>والتي تعد إلتقاء أسفل البطن بأعلى الفخذ على جانبي العانة و بسبب تكوينها فهي تحتوى على نقاط ضعف عدة وقد تكون مكان للإصابة بالفتوقات (<strong>الفتق الإربي</strong>)، وينتشرالفتق الإربي عادةً بشكل كبير بين الذكور عن الإناث، قد يصاب الأطفال بـالفتق الإربي في سن مُبكر بسبب وجود عيوب خلقية ، اما كبار السن ومع التقدم في العمرقد يصاب بـالفتق الإربي كذلك نتيجة تراكم الضغوط على جدار المعدة </p>\n<p><strong>” الأسباب و العوامل “</strong></p>\n<p>الفتق الإربي يحدث بسبب عدة اسباب أوعوامل أغلبها تُشكل وجود ضغط مُرتفع على جدار المعدة مثل : – (الكحة المزمنة – الإمساك المزمن – صعوبة وإنحباس البول) وفي بعض الحالات وجود تضخم في البروستاتا او وجود حمل حمل وجودهم قد يقلل من فرص الفتق الإربي بشكل كبير </p>\n<p><strong>” العلاج “</strong></p>\n<p>علاج الفتق الإربي يتمثل في القيام بالتدخل الجراحي او ما يسمي بـ جراحة جدار المعدة، فهي تعد الحل النهائي والوحيد لعلاج (الفتق – الفتق الإربي) بشكل كامل وهنا يمكن الإعتماد على الجراحة التقليدية او الجراحة بالمنظار للوصول لحل نهائي يعالج مشكلة (الفتق – الفتق الإربي)</p>",
+    "en": "<p>You may not hear much about the term “inguinal hernia”, even though it is one of the most common and widespread surgical problems in the world, </p>\n<p>and one we see often here at the Jeddah Hernia Club. First, we need to distinguish between two things: a hernia and an inguinal hernia. </p>\n<p><strong>“What is a <a href=\"/en/\">hernia</a>?” </strong></p>\n<p>It is a medical condition in which some tissues or organs come out of, or bulge from, their normal place because of a weakness or gap in the abdominal wall, which leads to abdominal wall surgery. </p>\n<p><strong>“What is an <a href=\"https://jeddahhernia-club.blogspot.com/2023/08/blog-post_46.html\">inguinal hernia</a>?”</strong></p>\n<p>It gets its name because it occurs in the groin (inguinal) area<strong> </strong>, where the lower abdomen meets the upper thigh on either side of the pubic bone. Because of its structure, this area contains several weak points that can become the site of hernias (<strong>inguinal hernia</strong>). Inguinal hernia is usually much more common in men than in women. Children may develop an inguinal hernia at an early age because of congenital defects, and older people may also develop one as they age, as pressure on the abdominal wall builds up. </p>\n<p><strong>“Causes and risk factors”</strong></p>\n<p>Inguinal hernia has several causes or factors, most of which create high pressure on the abdominal wall, such as: (chronic cough, chronic constipation, difficulty passing urine or urinary retention), and in some cases an enlarged prostate or pregnancy. Their presence can greatly increase the chances of an inguinal hernia. </p>\n<p><strong>“Treatment”</strong></p>\n<p>Inguinal hernia is treated with surgery, known as abdominal wall surgery. It is the final and only solution for completely treating a hernia or an inguinal hernia, and either traditional surgery or laparoscopic surgery can be used to reach a definitive solution to the problem.</p>"
+   },
+   "featured_image": null,
+   "published_at": "2023-08-28 16:14:01",
+   "show_in_topics": false,
+   "show_on_home": false,
+   "home_sort": 0
+  }
+ ],
+ "news": [
+  {
+   "wp_id": 1089,
+   "slug": "استضاف-نادي-جدة-لجراحة-الفتق-الجراح-ال",
+   "title": {
+    "ar": "استضاف نادي جدة لجراحة الفتق الجراح الإسباني العالمي ميجيل يورينا",
+    "en": "Jeddah Hernia Club Hosts World-Renowned Spanish Surgeon Miguel Ángel García Ureña"
+   },
+   "card_title": {
+    "ar": "استضافة الجراح الإسباني العالمي ميجيل يورينا",
+    "en": "Hosting Spanish Surgeon Miguel Ureña"
+   },
+   "image": "assets/media/2025/03/IMG-20250326-WA0013-768x768.jpg",
+   "content": {
+    "ar": "<p>استضاف نادي جدة لجراحة الفتق في منتصف فبراير2025<br/>الجراح الإسباني العالمي ميجيل يورينا<br/>Miguel Ángel García Ureña و الذي ألقى محاضرات قيمة عن عمليات ترميم جدار البطن في الفتوقات الكبيرة.<br/>و كانت وحدة جراحة جدار البطن في مستشفى الملك خالد الحرس الوطني قد استضافت قبلها الجراح الإسباني و الذي اجرى مع رئيس الوحدة و رئيس أقسام الجراحة الدكتور طارق جابر عدة عمليات ناجحة ،</p>",
+    "en": "<p>In mid-February 2025, the Jeddah Hernia Club hosted the world-renowned Spanish surgeon<br/>Miguel Ángel García Ureña, who gave valuable lectures on abdominal wall reconstruction for large hernias.<br/>Before that, the Abdominal Wall Surgery Unit at King Khalid National Guard Hospital had hosted the Spanish surgeon, who performed several successful operations together with the head of the unit and chairman of the surgery departments, Dr. Tariq Jaber.</p>"
+   },
+   "gallery": [
+    "assets/media/2025/03/IMG-20250326-WA0013.jpg",
+    "assets/media/2025/03/IMG-20250326-WA0014.jpg",
+    "assets/media/2025/03/IMG-20250326-WA0015.jpg",
+    "assets/media/2025/03/IMG-20250326-WA0016.jpg",
+    "assets/media/2025/03/IMG-20250326-WA0017.jpg"
+   ],
+   "videos": [],
+   "published_at": "2025-03-26 13:12:44",
+   "sort": 0
+  },
+  {
+   "wp_id": 1070,
+   "slug": "الاعتماد-الدولي-جراحة-الفتق-و-ترميم-جد",
+   "title": {
+    "ar": "الاعتماد الدولي جراحة الفتق و ترميم جدار البطن",
+    "en": "International Accreditation in Hernia Surgery and Abdominal Wall Reconstruction"
+   },
+   "card_title": null,
+   "image": "assets/media/2025/03/IMG-20250326-WA0011.jpg",
+   "content": {
+    "ar": "<p>تم الاعتماد الدولي جراحة الفتق و ترميم جدار البطن في مستشفى الملك خالد للحرس الوطني بجدة كمركز متميز في جراحات الفتق.<br/>و تم اعتماد الدكتور طارق جابر رئيس أقسام الجراحة في المستشفى و رئيس وحدة جراحة جدار البطن كجراح متميز في جراحات الفتق. و كذلك منح اللقب للجراحين بندر فليمبان و رامز عايش من قسم الجراحة.</p>",
+    "en": "<p>The hernia surgery and abdominal wall reconstruction service at King Khalid National Guard Hospital in Jeddah has received international accreditation as a center of excellence in hernia surgery.<br/>Dr. Tariq Jaber, chairman of the hospital’s surgery departments and head of the Abdominal Wall Surgery Unit, was accredited as a surgeon of excellence in hernia surgery. The title was also awarded to surgeons Bandar Filimban and Ramez Ayesh from the Department of Surgery.</p>"
+   },
+   "gallery": [
+    "assets/media/2025/03/IMG-20250326-WA0007.jpg",
+    "assets/media/2025/03/IMG-20250326-WA0008.jpg",
+    "assets/media/2025/03/IMG-20250326-WA0009.jpg",
+    "assets/media/2025/03/IMG-20250326-WA0010.jpg",
+    "assets/media/2025/03/IMG-20250326-WA0011.jpg",
+    "assets/media/2025/03/IMG-20250326-WA0012.jpg"
+   ],
+   "videos": [],
+   "published_at": "2025-03-26 13:04:41",
+   "sort": 0
+  },
+  {
+   "wp_id": 1121,
+   "slug": "استضافة-الجراح-الدنمركي-لارس-يورينسن",
+   "title": {
+    "ar": "استضافة الجراح الدنمركي لارس يورينسن",
+    "en": "Hosting Danish Surgeon Lars Jørgensen"
+   },
+   "card_title": null,
+   "image": "assets/media/2025/04/IMG-20250424-WA0004.jpg",
+   "content": {
+    "ar": "<h4>\\</h4><h4>اقام نادي جدة لجراحة الفتق مساء الخميس ١٥ ابريل ندوة علمية استضاف فيها الجراح الدنمركي لارس يورينسن الذي تحدث عن عمليات اصلاح جدار البطن بالمنظار ،<br/>تاتي هذه الندوة على هامش زيارة البروفيسور يورينسن لوحدة جراحة الفتق و ترميم جدار البطن في مستشفى الملك خالد للحرس الوطني بجدة، حيث قام مع رئيس أقسام الجراحة و رئيس النادي الدكتور طارق جابر و الفريق الطبي بإجراء عدة عمليات ناجحة باستخدام هذه التقنية.</h4>",
+    "en": "<h4>On the evening of Thursday, 15 April, the Jeddah Hernia Club held a scientific symposium hosting the Danish surgeon Lars Jørgensen, who spoke about laparoscopic abdominal wall repair.<br/>The symposium was held alongside Professor Jørgensen’s visit to the Hernia Surgery and Abdominal Wall Reconstruction Unit at King Khalid National Guard Hospital in Jeddah, where he performed several successful operations using this technique together with the chairman of the surgery departments and president of the club, Dr. Tariq Jaber, and the medical team.</h4>"
+   },
+   "gallery": [
+    "assets/media/2025/04/IMG-20250424-WA0002.jpg",
+    "assets/media/2025/04/IMG-20250424-WA0003.jpg",
+    "assets/media/2025/04/IMG-20250424-WA0004.jpg",
+    "assets/media/2025/04/IMG-20250424-WA0005.jpg",
+    "assets/media/2025/04/IMG-20250424-WA0006.jpg"
+   ],
+   "videos": [],
+   "published_at": "2025-04-30 16:28:15",
+   "sort": 0
+  },
+  {
+   "wp_id": 1256,
+   "slug": "استضافت-الجراح-اليوناني-المعروف-جريج",
+   "title": {
+    "ar": "استضافت الجراح اليوناني المعروف جريجوريس",
+    "en": "Hosting the Renowned Greek Surgeon Grigorios"
+   },
+   "card_title": null,
+   "image": "assets/media/2025/09/WhatsApp-Image-2025-09-08-at-12.21.42-PM.jpeg",
+   "content": {
+    "ar": "<h4>يوم الثلاثاء الثاني من سبتمبر<br/>استضافت وحدة جراحة الفتق و ترميم جدار البطن في مستشفى الملك خالد للحرس الوطني بجده الجراح اليوناني المعروف جريجوريس<br/>هاجي ماڤارودس<br/>و اجري رئيس القسم الدكتور طارق جابر و الفريق الجراحي مع الجراح الزائر عمليات معقدة لترميم جدار البطن<br/>و في المساء أقام نادي جدة لجراحة الفتق بالتعاون مع الجمعية السعودية للجراحة العامة و برعاية شركة بي دي لقاء عملي و حفل عشاء حضره مجموعة من الجراحين</h4>",
+    "en": "<h4>On Tuesday, 2 September,<br/>the Hernia Surgery and Abdominal Wall Reconstruction Unit at King Khalid National Guard Hospital in Jeddah hosted the renowned Greek surgeon Grigorios<br/>Chatzimavroudis.<br/>The head of the department, Dr. Tariq Jaber, and the surgical team performed complex abdominal wall reconstruction operations with the visiting surgeon.<br/>In the evening, the Jeddah Hernia Club, in cooperation with the Saudi Society of General Surgery and sponsored by BD, held a practical meeting and dinner attended by a group of surgeons.</h4>"
+   },
+   "gallery": [
+    "assets/media/2025/09/WhatsApp-Image-2025-09-08-at-12.21.42-PM.jpeg",
+    "assets/media/2025/09/WhatsApp-Image-2025-09-08-at-12.21.46-PM-2.jpeg",
+    "assets/media/2025/09/WhatsApp-Image-2025-09-08-at-12.21.45-PM-1.jpeg",
+    "assets/media/2025/09/WhatsApp-Image-2025-09-08-at-12.21.44-PM.jpeg",
+    "assets/media/2025/09/WhatsApp-Image-2025-09-08-at-12.21.43-PM-1-1.jpeg",
+    "assets/media/2025/09/WhatsApp-Image-2025-09-08-at-12.21.43-PM-2.jpeg",
+    "assets/media/2025/09/WhatsApp-Image-2025-09-08-at-12.21.42-PM-1.jpeg"
+   ],
+   "videos": [],
+   "published_at": "2025-09-08 14:10:33",
+   "sort": 0
+  },
+  {
+   "wp_id": 1143,
+   "slug": "جراحة-الفتق-الروبوتيةبالتعاون-مع-الج",
+   "title": {
+    "ar": "جراحة الفتق الروبوتيةبالتعاون مع الجمعية الـسعودية للجراحة العامة و برعاية شركة انتيوتف و الخليج الطبية",
+    "en": "Robotic Hernia Surgery, in Cooperation with the Saudi Society of General Surgery, Sponsored by Intuitive and Gulf Medical"
+   },
+   "card_title": null,
+   "image": null,
+   "content": {
+    "ar": "<p>بالتعاون مع الجمعية الـسعودية للجراحة العامة و برعاية شركة انتيوتف و الخليج الطبية أقام نادي جدة لجراحة الفتق لقاء علمياً و دوره تدريبية عن جراحة الفتق باستخدام الرجل الالي ( الروبوت) و ذلك يوم الخميس ٢٢-٥-٢٥</p><p>في فندق بارك حياة بمدينة جدة</p>",
+    "en": "<p>In cooperation with the Saudi Society of General Surgery, and sponsored by Intuitive and Gulf Medical, the Jeddah Hernia Club held a scientific meeting and training course on robotic hernia surgery on Thursday, 22 May 2025,</p><p>at the Park Hyatt Hotel in Jeddah.</p>"
+   },
+   "gallery": [],
+   "videos": [
+    "youtube:g5yyzxO_8mw"
+   ],
+   "published_at": "2025-05-29 18:43:24",
+   "sort": 0
+  }
+ ],
+ "videos": [
+  {
+   "type": "file",
+   "src": "assets/media/2023/05/WhatsApp-Video-2023-05-16-at-13.55.41.mp4"
+  },
+  {
+   "type": "file",
+   "src": "assets/media/2023/04/VIDEO-2023-04-04-22-22-29.mp4"
+  },
+  {
+   "type": "file",
+   "src": "assets/media/2023/05/WhatsApp-Video-2023-05-16-at-13.54.56.mp4"
+  },
+  {
+   "type": "file",
+   "src": "assets/media/2023/10/WhatsApp-Video-2023-10-16-at-19.09.48_24821c77.mp4"
+  },
+  {
+   "type": "youtube",
+   "src": "Is8yFEmZ1VI"
+  },
+  {
+   "type": "file",
+   "src": "assets/media/2024/03/whatsapp-1.mp4"
+  },
+  {
+   "type": "youtube",
+   "src": "g5yyzxO_8mw"
+  }
+ ],
+ "gallery": [
+  "assets/media/2023/05/WhatsApp-Image-2023-05-16-at-14.03.40.jpeg",
+  "assets/media/2023/09/WhatsApp-Image-2023-09-18-at-16.01.36.jpg",
+  "assets/media/2023/09/WhatsApp-Image-2023-09-18-at-16.01.35.jpg",
+  "assets/media/2023/05/WhatsApp-Image-2023-05-16-at-14.09.22.jpeg",
+  "assets/media/2023/05/WhatsApp-Image-2023-05-16-at-14.09.22-1.jpeg",
+  "assets/media/2023/05/WhatsApp-Image-2023-05-16-at-14.07.25.jpeg",
+  "assets/media/2023/05/WhatsApp-Image-2023-05-16-at-14.06.27.jpeg",
+  "assets/media/2023/05/WhatsApp-Image-2023-05-16-at-14.04.40.jpeg"
+ ],
+ "privacy": "<h2>من نحن</h2><p>عنوان موقعنا على الويب: https://herniaclub.com.</p><h2>تعليقات</h2><p>عندما يترك الزائرون تعليقاتهم على الموقع، نجمع البيانات الموضحة في نموذج التعليقات، وكذلك عنوان IP الخاص بالزائر وسلسلة وكلاء متصفح المستخدم للمساعدة في اكتشاف الرسائل غير المرغوب فيها.</p><p>قد يتم توفير سلسلة مجهولة المصدر تم إنشاؤها من عنوان بريدك الإلكتروني (وتسمى أيضًا hash) إلى خدمة Gravatar لمعرفة ما إذا كنت تستخدمها. سياسة خصوصية خدمة Gravatar متوفرة هنا: https://automattic.com/privacy/. بعد الموافقة على تعليقك، ستكون صورة ملفك الشخصي مرئية للعامة في سياق تعليقك.</p><h2>وسائط</h2><p>إذا قمت بتحميل الصور إلى موقع الويب، يجب تجنب تحميل الصور مع بيانات الموقع المضمنة (EXIF GPS). يمكن لزوّار الموقع تنزيل واستخراج أي بيانات موقع من الصور على موقع الويب.</p><h2>ملفات تعريف الارتباط</h2><p>إذا تركت تعليقًا على موقعنا، فيمكنك تمكين حفظ اسمك وعنوان بريدك الإلكتروني وموقعك الإلكتروني في ملفات تعريف الارتباط. هذه هي لراحتك حتى لا تضطر إلى ملء التفاصيل الخاصة بك مرة أخرى عند ترك تعليق آخر. ستستمر ملفات تعريف الارتباط هذه لمدة عام واحد.</p><p>إذا قمت بزيارة صفحة تسجيل الدخول الخاصة بنا، فسنهيئ ملف تعريف ارتباط مؤقت لتحديد ما إذا كان مستعرضك يقبل هذه الملفات. لايحوي ملف تعريف الارتباط هذا أي بيانات شخصية كما يتم التخلص منه عندما تقوم بإغلاق متصفحك.</p><p>عندما تسجّل الدخول نقوم أيضاً بتهيئة ملفات عديدة لتعريف الارتباط من أجل حفظ معلومات دخولك وخيارات شاشة العرض الخاصة بك. ملفات تعريف الارتباط لمعلومات الدخول تبقى ليومين، بينما تبقى ملفات تعريف ارتباط خيارات شاشة العرض لمدة سنة. سيستمر تسجيل دخولك طيلة أسبوعين عندما تختار \"تذكرني\"، وإذا قمت بتسجيل خروجك من الحساب، سيتم حذف ملفات تعريف ارتباط تسجيل الدخول.</p><p>سيُحفظ ملف إضافي لتعريف الارتباط في مستعرضك إذا قمت بتحرير أو نشر مقال. وهذا الملف لايتضمن أي بيانات شخصية فكل ما في الأمر أنه يشير إلى معرّف المقالة التي حررتها. وستنتهي صلاحيته بعد يوم واحد.</p><h2>المحتوى المضمّن من مواقع ويب أخرى</h2><p>المقالات على هذا الموقع قد تشمل محتوى مضمّناً (على سبيل المثال: كمقاطع الفيديو، الصور، المقالات .. الخ). يتصرّف المحتوى المضمَّن من مواقع ويب أخرى بالطريقة نفسها تماماً كما لو أن الزائر زار الموقع الآخر.</p><p>قد تجمع مواقع الويب هذه بيانات عنك، وتستخدم ملفات تعريف الارتباط، وتقوم بضمين تتبعًا إضافيًا – تابعًا لجهة ثالثة خارجية، وتراقب تفاعلك مع هذا المحتوى المضمّن، بما في ذلك تتبع تفاعلك مع المحتوى المضمن إذا كان لديك حساب وتم تسجيل دخولك إلى ذلك الموقع.</p><h2>مع من نشارك بياناتك</h2><p>إذا طلبت إعادة تعيين كلمة المرور، فسيتم تضمين عنوان IP الخاص بك في رسالة البريد الإلكتروني لإعادة التعيين.</p><h2>ماهي مدة احتفاظنا ببياناتك</h2><p>إذا تركت تعليقاً، فسيتم الاحتفاظ بالتعليق والبيانات الوصفية الخاصة به إلى أجل غير مسمى. وهذا حتى يمكننا التعرّف على أي تعليقات متتابعة والموافقة عليها تلقائياً بدلاً من الاحتفاظ بها في قائمة انتظار المراجعة للموافقة عليها.</p><p>بالنسبة للمستخدمين الذين قاموا بالتسجيل على موقعنا (إن وجد)، نقوم أيضًا بتخزين المعلومات الشخصية التي يقدمونها في ملف تعريف المستخدم الخاص بهم. يمكن لجميع المستخدمين الاطلاع على معلوماتهم الشخصية أو تعديلها أو حذفها في أي وقت (باستثناء أنه لا يمكنهم تغيير اسم المستخدم الخاص بهم). يمكن لمسؤولي مواقع الويب أيضًا رؤية هذه المعلومات وتحريرها.</p><h2>ماهي الحقوق العائدة لك على بياناتك</h2><p>إذا كان لديك حساب على هذا الموقع، أو تركت تعليقات، يمكنك طلب الحصول على ملف يتم تصديره من البيانات الشخصية التي نحتفظ بها عنك، بما في ذلك أي بيانات قدمتها لنا. يمكنك أيضًا طلب حذف أي بيانات شخصية نحتفظ بها عنك. هذا لا يشمل أي بيانات نحن ملزمون بالحفاظ عليها لأغراض إدارية أو قانونية أو أمنية.</p><h2>Where your data is sent</h2><p>يمكن التحقق من تعليقات الزوار من خلال خدمة الكشف عن الرسائل غير المرغوب فيها تلقائيًا.</p>",
+ "about": {
+  "ar": "<p>نادي جدة لجراحة الفتق هو تجمع حرفي علمي يضم الجراحين المهتمين بجراحة الفتق و ترميم جدار البطن في السعودية. انطلق النادي عام ٢٠١٦ و عقد اول مؤتمر من نوعه في السعودية معني بجراحة الفتق في مدينة جدة في فبراير ٢٠١٧ بالتعاون مع الجمعية السعودية لجراحة المناظير ثم تم عقد عدة لقاءات و ندوات بالتعاون مع الجمعية السعودية للجراحة العامة .</p><p>النادي تجمع غير ربحي معني بتطوير و تقنين جراحات الفتق و جدار البطن لدى المختصين و التواصل نشر الوعي الصحي في هذا المجال عند الجمهور.</p>",
+  "en": "<p>Jeddah Hernia Club is a professional scientific group of surgeons interested in hernia surgery and abdominal wall reconstruction in Saudi Arabia. The club started in 2016 and held the first conference of its kind in Saudi Arabia dedicated to hernia surgery in Jeddah in February 2017, in cooperation with the Saudi Society of Laparoscopic Surgery. Several meetings and seminars followed in cooperation with the Saudi Society of General Surgery.</p><p>The club is a non-profit group dedicated to developing and standardizing hernia and abdominal wall surgery among specialists, and to spreading health awareness about this field among the public.</p>"
+ },
+ "images": {
+  "logo": "assets/media/2023/02/WhatsApp_Image_2022-11-02_at_13.50.01-removebg-preview-1.png",
+  "favicon": "assets/media/2023/05/cropped-WhatsApp_Image_2022-11-02_at_13.50.01-removebg-preview-1_500x500-192x192.png",
+  "hero": "assets/media/2023/02/ezgif.com-resize.gif",
+  "about_bg": "assets/media/2022/10/WhatsApp-Image-2022-10-18-at-1.09.12-PM.jpeg",
+  "contact_bg": "assets/media/2023/02/doctor-istock-1113861-16539290861.jpg",
+  "topic_icon": "assets/media/2023/05/new-3.png",
+  "member_avatar": "assets/media/2022/08/imgbin-surgery-hospital-health-care-medicine-physician-others-sQnr-1.png"
+ },
+ "wp_pages": {
+  "": 19,
+  "about-us": 20,
+  "management": 377,
+  "members": 23,
+  "topics": 280,
+  "activities": 2,
+  "اتصل-بنا": 21,
+  "privacy-policy": 3
+ }
+}

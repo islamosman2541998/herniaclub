@@ -1,0 +1,36 @@
+/*
+ * Hacen Tunisia — one family, three weights:
+ *   300 = Hacen Tunisia Lt   (meta / captions)
+ *   400 = Hacen Tunisia      (body text)
+ *   700 = Hacen Tunisia Bd   (headings, buttons, nav)
+ *
+ * Currently served from cdnfonts. To self-host: put the .woff2/.woff files in
+ * assets/fonts/ and add  url('../fonts/HacenTunisia-Bd.woff2') format('woff2'),
+ * before the cdnfonts url in each block.
+ */
+@font-face {
+    font-family: 'Hacen Tunisia';
+    font-style: normal;
+    font-weight: 300;
+    font-display: swap;
+    src: local('Hacen Tunisia Lt'),
+         url('https://fonts.cdnfonts.com/s/19931/Hacen%20Tunisia%20Lt.woff') format('woff');
+}
+
+@font-face {
+    font-family: 'Hacen Tunisia';
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: local('Hacen Tunisia'),
+         url('https://fonts.cdnfonts.com/s/19931/Hacen%20Tunisia.woff') format('woff');
+}
+
+@font-face {
+    font-family: 'Hacen Tunisia';
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: local('Hacen Tunisia Bd'),
+         url('https://fonts.cdnfonts.com/s/19931/Hacen%20Tunisia%20Bd.woff') format('woff');
+}
