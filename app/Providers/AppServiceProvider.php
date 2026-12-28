@@ -26,9 +26,13 @@ class AppServiceProvider extends ServiceProvider
 
         // On the live server every generated link (canonical, sitemap, Open Graph) uses APP_URL
         // exactly: https://herniaclub.com, never www or http.
-        if ($this->app->environment('production') && str_starts_with((string) config('app.url'), 'http')) {
-            URL::forceRootUrl(rtrim(config('app.url'), '/'));
-            if (str_starts_with(config('app.url'), 'https://')) {
+        // A malformed APP_URL (e.g. "https:example.com" without //) is ignored, so links then follow the
+        // address the visitor used instead of breaking every CSS, JS and image link on the site.
+        $appUrl = rtrim((string) config('app.url'), '/');
+        if ($this->app->environment('production')
+            && preg_match('#^https?://[^/\s]+#i', $appUrl) && filter_var($appUrl, FILTER_VALIDATE_URL)) {
+            URL::forceRootUrl($appUrl);
+            if (str_starts_with(strtolower($appUrl), 'https://')) {
                 URL::forceScheme('https');
             }
         }
