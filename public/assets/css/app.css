@@ -529,6 +529,43 @@ section[id] { scroll-margin-top: 70px; } /* keep anchors clear of the sticky hea
     font-size: var(--fs-sm);
 }
 .topic-card .link-arrow { margin-top: auto; padding-top: 18px; border-top: 1px solid var(--line); width: 100%; justify-content: center; }
+.topic-card__body { display: flex; flex: 1; flex-direction: column; align-items: center; width: 100%; }
+/* topic with a featured image: photo across the top of the card */
+.topic-card--photo { padding: 0; }
+.topic-card--photo .topic-card__body { padding: 30px 26px 26px; }
+.topic-card__photo {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    overflow: hidden;
+    background: var(--bg-soft);
+}
+.topic-card__photo::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(20, 12, 14, 0) 55%, rgba(20, 12, 14, .35));
+    pointer-events: none;
+}
+.topic-card__photo img { width: 100%; height: 100%; object-fit: cover; transition: transform .7s var(--ease); }
+.topic-card--photo:hover .topic-card__photo img { transform: scale(1.06); }
+/* small round mark sitting on the photo's bottom edge */
+.topic-card__badge {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    place-items: center;
+    width: 52px;
+    height: 52px;
+    margin: -26px auto -12px;
+    border-radius: 50%;
+    background: var(--red);
+    color: #fff;
+    font-size: 1.4rem;
+    box-shadow: 0 0 0 5px #fff, 0 10px 24px -8px rgba(227, 22, 30, .6);
+    transition: transform .35s var(--ease);
+}
+.topic-card--photo:hover .topic-card__badge { transform: rotate(-10deg) scale(1.08); }
 
 /* --- Member card --- */
 .member-card { text-align: center; }
@@ -791,6 +828,8 @@ section[id] { scroll-margin-top: 70px; } /* keep anchors clear of the sticky hea
 .video-tile__play {
     position: absolute;
     inset: 0;
+    z-index: 0;
+    isolation: isolate;
     display: grid;
     place-items: center;
     width: 100%;
@@ -818,7 +857,46 @@ section[id] { scroll-margin-top: 70px; } /* keep anchors clear of the sticky hea
 
 /* ---------- 13. Gallery (Swiper) ---------- */
 .gallery { position: relative; padding-bottom: 44px; }
+.gallery__frame { position: relative; }
 .gallery .swiper-slide { height: auto; }
+/* heading above a slider row (Settings → Home page → Activities sliders) */
+.gallery__heading {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 0 0 22px;
+    font-size: var(--fs-lg);
+    color: var(--ink);
+}
+.gallery__heading::before {
+    content: "";
+    flex: none;
+    width: 6px;
+    height: 1.3em;
+    border-radius: 6px;
+    background: linear-gradient(180deg, var(--red), var(--red-700));
+}
+/* a card in a slider: video or photo with its title under it */
+.media-card { display: flex; flex-direction: column; height: 100%; margin: 0; }
+.media-card .video-tile,
+.media-card .gallery__item { flex: none; }
+.media-card .video-tile { aspect-ratio: 16 / 10; }
+.media-card__title {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    margin-top: 12px;
+    padding-inline: 4px;
+    font-size: var(--fs-sm);
+    font-weight: var(--fw-bold);
+    line-height: 1.7;
+    color: var(--ink);
+    transition: color .25s var(--ease);
+}
+.media-card:hover .media-card__title { color: var(--red); }
+/* with titles under the cards, keep the arrows centred on the picture, not on picture + title */
+.gallery--captions .gallery__nav { top: calc(50% - 22px - 1.7em); }
 .gallery__item {
     display: block;
     aspect-ratio: 4 / 3;

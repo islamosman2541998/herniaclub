@@ -1,4 +1,4 @@
-@extends('front.layout', ['navCurrent' => 'home', 'bodyClass' => 'index', 'swiper' => (in_array('activities', $sections, true) && $gallery->isNotEmpty()) || (in_array('hero', $sections, true) && $slides->count() > 1)])
+@extends('front.layout', ['navCurrent' => 'home', 'bodyClass' => 'index', 'swiper' => (in_array('activities', $sections, true) && ($gallery->isNotEmpty() || $videos->isNotEmpty())) || (in_array('hero', $sections, true) && $slides->count() > 1)])
 
 @section('content')
 @foreach ($sections as $section)
@@ -107,16 +107,28 @@
             <section class="section home-activities">
                 <div class="container">
                     @include('front.partials.section-title', ['title' => tsetting('home_activities_title', \App\Models\Page::titleFor('activities')), 'href' => \App\Models\Page::urlFor('activities')])
-                    @if ($videos->isNotEmpty())
-                        <div class="video-grid">
-                            @foreach ($videos as $video)
-                                @include('front.partials.video-tile', ['video' => $video->tile()])
-                            @endforeach
-                        </div>
+                    {{-- Settings → Home page → Activities sliders --}}
+                    @if ($videos->isNotEmpty() && setting('home_videos_enabled', true))
+                        @include('front.partials.slider', [
+                            'items' => $videos->map(fn ($v) => ['video' => $v->tile(), 'title' => $v->title])->all(),
+                            'heading' => tsetting('home_videos_title'),
+                            'perView' => setting('home_videos_per_view', 4),
+                            'autoplay' => setting('home_videos_autoplay', true) ? setting('home_videos_interval', 5) : 0,
+                            'loop' => setting('home_videos_loop', true),
+                            'captions' => setting('home_videos_captions', true),
+                        ])
                     @endif
-                    @if ($gallery->isNotEmpty())
-                        <div class="mt-lg">
-                            @include('front.partials.gallery', ['images' => $gallery->map(fn ($g) => [$g->image, $g->caption])->all(), 'alt' => __('site.activities_gallery')])
+                    @if ($gallery->isNotEmpty() && setting('home_gallery_enabled', true))
+                        <div class="{{ $videos->isNotEmpty() && setting('home_videos_enabled', true) ? 'mt-lg' : '' }}">
+                            @include('front.partials.gallery', [
+                                'images' => $gallery->map(fn ($g) => [$g->image, $g->caption])->all(),
+                                'alt' => __('site.activities_gallery'),
+                                'heading' => tsetting('home_gallery_title'),
+                                'perView' => setting('home_gallery_per_view', 3),
+                                'autoplay' => setting('home_gallery_autoplay', true) ? setting('home_gallery_interval', 4) : 0,
+                                'loop' => setting('home_gallery_loop', true),
+                                'captions' => setting('home_gallery_captions', true),
+                            ])
                         </div>
                     @endif
                     <div class="text-center mt-lg">

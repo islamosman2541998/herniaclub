@@ -15,7 +15,7 @@ return [
 
     'name' => env('APP_NAME', 'Laravel'),
 
-    'asset_version' => env('ASSET_VERSION', '26'),
+    'asset_version' => env('ASSET_VERSION', '28'),
 
     // first dashboard account (database/seeders/AdminSeeder.php); read here so it still works with a cached config
     'admin_email' => env('ADMIN_EMAIL', 'admin@herniaclub.com'),

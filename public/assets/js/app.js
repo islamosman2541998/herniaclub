@@ -89,44 +89,70 @@
         }, { passive: true });
     }
 
-    /* YouTube: load the iframe only on click */
-    document.querySelectorAll('[data-youtube]').forEach((btn) => {
-        btn.addEventListener('click', () => {
-            const id = btn.dataset.youtube;
+    /* A slider stops moving on its own once the visitor starts a video in it */
+    const holdSlider = (el) => el.closest('.swiper')?.swiper?.autoplay?.stop();
+
+    /* Videos load only on click: YouTube as an iframe, uploaded files as an HTML5 player */
+    document.addEventListener('click', (e) => {
+        const yt = e.target.closest('[data-youtube]');
+        const file = e.target.closest('[data-video]');
+        if (!yt && !file) return;
+        holdSlider(yt || file);
+        if (yt) {
             const iframe = document.createElement('iframe');
-            iframe.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0`;
-            iframe.title = btn.getAttribute('aria-label') || 'YouTube video';
+            iframe.src = `https://www.youtube-nocookie.com/embed/${yt.dataset.youtube}?autoplay=1&rel=0`;
+            iframe.title = yt.getAttribute('aria-label') || 'YouTube video';
             iframe.allow = 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture';
             iframe.allowFullscreen = true;
-            btn.replaceWith(iframe);
-        });
+            yt.replaceWith(iframe);
+            return;
+        }
+        const video = document.createElement('video');
+        video.src = file.dataset.video;
+        video.controls = true;
+        video.playsInline = true;
+        video.poster = file.querySelector('img')?.src || '';
+        file.replaceWith(video);
+        video.play().catch(() => {});
     });
 
     /* Only one HTML5 video plays at a time */
     document.addEventListener('play', (e) => {
         document.querySelectorAll('video').forEach((v) => v !== e.target && v.pause());
+        if (e.target.closest) holdSlider(e.target);
     }, true);
 
-    /* Gallery sliders */
+    /* Card sliders (videos, photos). Options come from the dashboard as data attributes. */
     const initGalleries = () => {
         if (typeof window.Swiper === 'undefined') return;
         document.querySelectorAll('[data-gallery]').forEach((el) => {
             const wrap = el.closest('.gallery');
-            new window.Swiper(el, {
+            const perView = Math.max(1, parseInt(el.dataset.perView, 10) || 3);
+            const count = el.querySelectorAll('.swiper-slide').length;
+            const delay = parseInt(el.dataset.autoplay, 10) || 0;
+            // Swiper needs enough cards to loop smoothly; with fewer it rewinds to the first one instead
+            const loop = el.dataset.loop === '1' && count >= perView + 2;
+            const swiper = new window.Swiper(el, {
                 slidesPerView: 1.15,
                 spaceBetween: 16,
                 grabCursor: true,
                 watchOverflow: true,
+                loop,
+                rewind: el.dataset.loop === '1' && !loop,
+                autoplay: delay && count > perView ? { delay, disableOnInteraction: false, pauseOnMouseEnter: true } : false,
                 pagination: { el: wrap.querySelector('.swiper-pagination'), clickable: true },
                 navigation: {
                     nextEl: wrap.querySelector('.gallery__nav--next'),
                     prevEl: wrap.querySelector('.gallery__nav--prev'),
                 },
                 breakpoints: {
-                    560: { slidesPerView: 2, spaceBetween: 20 },
-                    960: { slidesPerView: 3, spaceBetween: 24 },
+                    560: { slidesPerView: Math.min(2, perView), spaceBetween: 20 },
+                    960: { slidesPerView: Math.min(3, perView), spaceBetween: 24 },
+                    1200: { slidesPerView: perView, spaceBetween: 24 },
                 },
             });
+            // moving to other cards pauses any video left playing
+            swiper.on('slideChange', () => el.querySelectorAll('video').forEach((v) => v.pause()));
         });
     };
     if (document.querySelector('[data-gallery]')) {

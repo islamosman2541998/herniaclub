@@ -32,9 +32,14 @@ class Video extends Model
         return ['type' => 'file', 'src' => media($value)];
     }
 
-    /** ['type', 'src'] for the video tile. */
+    /** ['type', 'src', 'poster', 'title'] for the video tile. */
     public function tile(): array
     {
-        return $this->type === 'youtube' ? ['type' => 'youtube', 'src' => $this->src] : ['type' => 'file', 'src' => media($this->src)];
+        return [
+            'type' => $this->type === 'youtube' ? 'youtube' : 'file',
+            'src' => $this->type === 'youtube' ? $this->src : media($this->src),
+            'poster' => $this->poster,
+            'title' => $this->title,
+        ];
     }
 }
