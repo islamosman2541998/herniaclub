@@ -102,7 +102,7 @@ class SettingsSeeder extends Seeder
             'seo_description' => $t('نادي جدة لجراحة الفتق تجمع حرفي علمي يضم الجراحين المهتمين بجراحة الفتق و ترميم جدار البطن في السعودية.', 'Jeddah Hernia Club is a scientific group of surgeons interested in hernia surgery and abdominal wall reconstruction in Saudi Arabia.'),
             'seo_home_description' => $t('', ''),
             'seo_keywords' => $t('نادي جدة لجراحة الفتق, جراحة الفتق, الفتق الإربي, ترميم جدار البطن, جدة', 'Jeddah Hernia Club, hernia surgery, inguinal hernia, abdominal wall reconstruction, Jeddah'),
-            'seo_og_image' => $img['logo'],
+            'seo_og_image' => 'assets/img/share-image.jpg',
             'seo_twitter_handle' => '@HerniaClub',
             'seo_facebook_app_id' => '',
             'schema_type' => 'MedicalOrganization',

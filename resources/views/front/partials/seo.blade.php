@@ -7,7 +7,13 @@
   $shareTitle = trim(strip_tags($seo['share_title'] ?? '')) ?: ($pageTitle ?: $fullTitle);
   $description = trim($seo['description'] ?? '') ?: tsetting('seo_description');
   $keywords = trim($seo['keywords'] ?? '') ?: tsetting('seo_keywords');
-  $image = media($seo['image'] ?? null) ?: media(setting('seo_og_image', setting('logo')));
+  // the page's own image, else Settings → SEO → default share image (1200×630), else the logo
+  $imagePath = media($seo['image'] ?? null) ? $seo['image'] : (setting('seo_og_image') ?: setting('logo'));
+  // the bare logo gets cropped by Facebook, WhatsApp and X, so a page using it as its image shares the wide image instead
+  if ($imagePath === setting('logo') && setting('seo_og_image')) {
+      $imagePath = setting('seo_og_image');
+  }
+  $image = media($imagePath);
   $canonical = $seo['canonical'] ?? rtrim(url()->current(), '/').'/';
   $noindex = !empty($seo['noindex']) || !setting('seo_indexing', true);
   $path = trim(preg_replace('#^en(/|$)#', '', rawurldecode(request()->path())), '/');
@@ -44,7 +50,10 @@
 <meta property="og:image" content="{{ $image }}">
 <meta property="og:image:secure_url" content="{{ str_replace('http://', 'https://', $image) }}">
 <meta property="og:image:alt" content="{{ $pageTitle ?: $siteName }}">
-@if ($size = \App\Support\Seo::imageSize($seo['image'] ?? setting('seo_og_image', setting('logo'))))
+@if ($type = ['jpg' => 'image/jpeg', 'jpeg' => 'image/jpeg', 'png' => 'image/png', 'webp' => 'image/webp'][strtolower(pathinfo(parse_url($image, PHP_URL_PATH) ?? '', PATHINFO_EXTENSION))] ?? null)
+<meta property="og:image:type" content="{{ $type }}">
+@endif
+@if ($size = \App\Support\Seo::imageSize($imagePath))
 <meta property="og:image:width" content="{{ $size[0] }}">
 <meta property="og:image:height" content="{{ $size[1] }}">
 @endif
